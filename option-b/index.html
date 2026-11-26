@@ -140,7 +140,7 @@
     <div class="wrap">
       <header class="section-head">
         <p class="eyebrow">what we fix</p>
-        <h2 id="services-title">Nine things we do, and do every day</h2>
+        <h2 id="services-title">Nine things we fix</h2>
         <p class="section-intro">Slab leaks and water heaters are what North Texas homes call us about most, so they get top billing. <span class="tag">Sample</span></p>
       </header>
 
@@ -210,6 +210,7 @@
           <div>
             <h3>Emergency leak and burst-pipe repair</h3>
             <p>Shut off the water, then call. The emergency line is answered 24/7, and there's no after-hours surcharge. <span class="tag tag-light">Sample</span></p>
+            <a class="urgent-call" href="tel:+18175550143"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(817) 555-0143</a>
           </div>
         </li>
         <li class="service">
@@ -218,16 +219,6 @@
             <h3>Drain cleaning and hydro-jetting</h3>
             <p>Hydro-jetting uses high-pressure water to scour grease and debris from drain lines.</p>
           </div>
-        </li>
-        <li class="service service-photo">
-          <figure>
-            <img src="../assets/img/sink-drain-closeup-800.webp"
-                 srcset="../assets/img/sink-drain-closeup-800.webp 800w, ../assets/img/sink-drain-closeup-1600.webp 1600w"
-                 sizes="(min-width: 900px) 28vw, 90vw"
-                 width="800" height="583" loading="lazy"
-                 alt="Close-up of a stainless steel sink drain strainer">
-            <figcaption>Stainless sink drain strainer</figcaption>
-          </figure>
         </li>
         <li class="service">
           <svg class="svc-icon" aria-hidden="true"><use href="#i-camera"/></svg>
@@ -353,14 +344,6 @@
               <p>Close the cold-water valve on the pipe at the top of the tank, turning clockwise until it stops. No valve? Close the home's main shutoff.</p>
             </div>
           </div>
-          <figure class="wait-photo">
-            <img src="../assets/img/wrench-in-steel-sink-800.webp"
-                 srcset="../assets/img/wrench-in-steel-sink-800.webp 800w, ../assets/img/wrench-in-steel-sink-1600.webp 1600w"
-                 sizes="(min-width: 900px) 20vw, 80vw"
-                 width="800" height="1067" loading="lazy"
-                 alt="Wrench resting on the edge of a wet stainless steel sink">
-            <figcaption>A wrench on a wet steel sink</figcaption>
-          </figure>
         </article>
       </div>
     </div>
@@ -407,19 +390,38 @@
         </div>
 
         <aside class="heater-side">
-          <figure class="heater-photo">
-            <img src="../assets/img/water-heater-tank-hands-pliers-800.webp"
-                 srcset="../assets/img/water-heater-tank-hands-pliers-800.webp 800w, ../assets/img/water-heater-tank-hands-pliers-1600.webp 1600w"
-                 sizes="(min-width: 900px) 30vw, 90vw"
-                 width="800" height="518" loading="lazy"
-                 alt="Hand tightening a water heater supply connection with pliers">
-            <figcaption>Tightening a water heater supply connection</figcaption>
+          <figure class="leak-figure">
+            <svg class="illus draw" viewBox="0 0 360 300" role="img" aria-labelledby="leak-ill-t">
+              <title id="leak-ill-t">Drawing of a tank water heater with its top fittings, relief valve and drain valve labeled as often repairable, and a puddle at the base of the tank labeled as usually needing a new tank</title>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ln" pathLength="1" d="M145 56 V18 M195 56 V18"/>
+                <rect class="fit-ok" x="139" y="32" width="12" height="10" rx="2"/>
+                <rect class="fit-ok" x="189" y="32" width="12" height="10" rx="2"/>
+                <rect class="ln body" pathLength="1" x="120" y="56" width="100" height="200" rx="22"/>
+                <path class="ln thin" d="M120 78 H220"/>
+                <rect class="fit-ok" x="220" y="92" width="16" height="14" rx="2"/>
+                <path class="ln" pathLength="1" d="M236 99 H250 V226"/>
+                <rect class="fit-ok" x="162" y="220" width="16" height="12" rx="2"/>
+                <path class="ln" d="M170 232 v8"/>
+                <path class="ln" d="M140 256 v10 M200 256 v10"/>
+                <path class="ln thin" d="M90 268 H260"/>
+                <path class="leader" d="M104 30 H136 M268 84 L240 98 M104 226 H158"/>
+                <path class="leader bad" d="M266 280 L212 274"/>
+              </g>
+              <ellipse class="puddle" cx="170" cy="275" rx="44" ry="6"/>
+              <path class="drop bad-drop" d="M154 258c3 5 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6 6-11z"/>
+              <text x="100" y="35" text-anchor="end" class="svg-label strong">Top fittings</text>
+              <text x="272" y="82" class="svg-label strong">Relief valve</text>
+              <text x="100" y="231" text-anchor="end" class="svg-label strong">Drain valve</text>
+              <text x="270" y="285" class="svg-label bad-label">Base of tank</text>
+            </svg>
+            <figcaption><span class="key key-ok" aria-hidden="true"></span>Often repairable <span class="key key-bad" aria-hidden="true"></span>Usually means a new tank</figcaption>
           </figure>
           <div class="sticky-note">
             <h3>How old is yours?</h3>
             <p>Your heater's age is coded in its serial number, and every brand codes it differently. Send us a photo of the label at <a href="mailto:hello@example.com">hello@example.com</a> and we'll tell you. <span class="tag">Sample</span></p>
           </div>
-          <p class="permit-line"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Replacing a water heater in Fort Worth requires a city plumbing permit. We pull it and schedule the inspection on every replacement. <span class="tag">Sample</span></p>
+          <p class="permit-line"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Replacing a water heater in Fort Worth requires a city plumbing permit. We pull it and schedule the inspection on every replacement. <span class="tag">Sample</span></p>
         </aside>
       </div>
     </div>
@@ -478,13 +480,6 @@
             <p class="coupon-text">on a water heater replacement quote</p>
             <span class="tag">Sample</span>
           </article>
-          <figure class="plunger">
-            <img src="../assets/img/plunger-red-top-view-800.webp"
-                 srcset="../assets/img/plunger-red-top-view-800.webp 800w, ../assets/img/plunger-red-top-view-1600.webp 1600w"
-                 sizes="(min-width: 900px) 22vw, 90vw"
-                 width="800" height="534" loading="lazy"
-                 alt="Red rubber plunger viewed from above on a plain background">
-          </figure>
         </div>
       </div>
       <p class="fine-print">Sample offers for this design preview. One coupon per visit.</p>

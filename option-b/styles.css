@@ -71,8 +71,8 @@ h1, h2, h3, h4 { line-height: 1.12; margin: 0; color: var(--teal-900); font-weig
 p { margin: 0; }
 a { color: var(--teal-700); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 a:hover { color: var(--teal-900); }
-ul[role="list"], ol { margin: 0; padding: 0; }
-ul[role="list"] { list-style: none; }
+:where(ul[role="list"]), :where(ol) { margin: 0; padding: 0; }
+:where(ul[role="list"]) { list-style: none; }
 figure { margin: 0; }
 strong { font-weight: 700; }
 
@@ -553,8 +553,6 @@ strong { font-weight: 700; }
 .notecard {
   position: relative;
   background-color: var(--paper);
-  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent calc(1.7rem - 1px), rgb(14 97 104 / 0.09) calc(1.7rem - 1px), rgb(14 97 104 / 0.09) 1.7rem);
-  background-position: 0 4.6rem;
   border-radius: 6px;
   padding: var(--s-6) var(--s-5) var(--s-8);
   box-shadow: var(--shadow-paper);
@@ -596,14 +594,11 @@ strong { font-weight: 700; }
 .heater-step { border-left: 3px solid var(--teal-200); padding-left: var(--s-4); }
 .heater-step h4 { font-size: 1.1875rem; margin-bottom: var(--s-1); color: var(--teal-800); }
 .heater-step-then { border-left-color: var(--marigold); }
-.wait-photo { margin-top: var(--s-6); }
-.wait-photo img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
-.wait-photo figcaption { font-size: 0.875rem; color: var(--ink-soft); margin-top: var(--s-2); }
 
 @media (min-width: 900px) {
-  .wait-grid { grid-template-columns: 1.1fr 0.9fr; gap: var(--s-10); align-items: start; }
+  .wait-grid { grid-template-columns: 1.1fr 0.9fr; gap: var(--s-10); align-items: stretch; }
   .notecard { padding: var(--s-8) var(--s-8) var(--s-10); }
-  .notecard:nth-child(2) { transform: rotate(0.5deg); margin-top: var(--s-6); }
+
 }
 
 /* ---------- Water heater guide ---------- */
@@ -655,8 +650,6 @@ strong { font-weight: 700; }
   transform: rotate(45deg);
 }
 .heater-side { display: grid; gap: var(--s-6); align-content: start; }
-.heater-photo img { border-radius: var(--radius-lg); border: 2px solid var(--teal-800); width: 100%; }
-.heater-photo figcaption { font-size: 0.875rem; color: var(--ink-soft); margin-top: var(--s-2); }
 .sticky-note {
   background: var(--marigold-soft);
   padding: var(--s-6);
@@ -665,8 +658,8 @@ strong { font-weight: 700; }
   transform: rotate(-1deg);
 }
 .sticky-note h3 { font-family: var(--font-hand); font-weight: 700; font-size: 2rem; color: var(--teal-900); margin-bottom: var(--s-2); letter-spacing: 0; }
-.permit-line { display: flex; gap: 0.6rem; align-items: flex-start; font-weight: 500; }
-.permit-line .icon { color: var(--teal-600); margin-top: 0.2em; stroke-width: 3; }
+.permit-line { position: relative; padding-left: 1.8rem; font-weight: 500; }
+.permit-line .icon { position: absolute; left: 0; top: 0.25em; color: var(--teal-600); stroke-width: 3; }
 
 @media (min-width: 700px) {
   .lifespan { grid-template-columns: 1fr 1fr; }
@@ -736,8 +729,6 @@ strong { font-weight: 700; }
   .plan-grid { grid-template-columns: 1fr 1fr; gap: var(--s-12); align-items: start; }
   .plan-card { padding: var(--s-10); }
 }
-.plunger { display: block; margin: 6px; border-radius: var(--radius); overflow: hidden; border: 2px solid rgb(255 255 255 / 0.2); }
-.plunger img { width: 100%; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 50%; }
 @media (max-width: 520px) { .coupon-art { display: none; } }
 
 /* ---------- Reviews ---------- */
@@ -1014,4 +1005,63 @@ body > a.float-call.float-call { padding: 0; }
   .hero-ctas { margin-top: var(--s-4); gap: var(--s-2); }
   .hero-ctas .btn-lg { min-height: 52px; }
   .hero-license { margin-top: var(--s-2); padding-top: var(--s-2); }
+}
+
+/* ---------- Review round 1 ---------- */
+.plan-list { margin: var(--s-6) 0 var(--s-8); }
+.city-list { margin-top: var(--s-5); }
+
+/* B7: keep "Give us a call." together */
+.hero-title { text-wrap: balance; }
+.hero-title span { white-space: nowrap; }
+
+/* B3: on wide screens the number is the dominant shape */
+@media (min-width: 1400px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr); }
+  .hero-phone-number { font-size: clamp(5.4rem, 6.2vw, 7.5rem); }
+  .hero-art { max-width: 29rem; justify-self: end; }
+}
+
+/* B8: emergency card gets more room */
+.urgent-call {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  margin-top: var(--s-4);
+  min-height: 44px; padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: var(--marigold); color: var(--teal-900);
+  font-weight: 800; font-size: 1.125rem; text-decoration: none;
+}
+.urgent-call .icon { fill: currentColor; stroke: none; }
+.urgent-call:hover { background: var(--marigold-soft); color: var(--teal-900); }
+.service-urgent .urgent-call:focus-visible { outline-color: var(--marigold-soft); }
+@media (min-width: 1100px) {
+  .service-urgent { grid-column: span 2; padding: var(--s-6) var(--s-8); }
+  .service-urgent h3 { font-size: var(--text-xl); }
+  .service-urgent p { font-size: var(--text-lg); max-width: 34em; }
+  .service-urgent .svc-icon { width: 64px; height: 64px; padding: 12px; }
+}
+
+/* X1: leak-point diagram */
+.leak-figure { background: var(--paper); border: 2px solid var(--teal-800); border-radius: var(--radius-lg); padding: var(--s-5); }
+.leak-figure .illus { width: 100%; height: auto; display: block; }
+.illus .fit-ok { fill: var(--teal-200); stroke: var(--teal-800); stroke-width: 2.5; }
+.illus .leader { stroke: var(--teal-700); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.illus .leader.bad { stroke: var(--brick); }
+.illus .puddle { fill: rgb(162 52 31 / 0.18); stroke: var(--brick); stroke-width: 2; }
+.illus .bad-drop { fill: var(--brick); }
+.svg-label.bad-label { font-weight: 800; fill: var(--brick); }
+.leak-figure figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; margin-top: var(--s-3); font-size: 0.9375rem; color: var(--ink-soft); }
+.key { display: inline-block; width: 14px; height: 14px; border-radius: 3px; }
+.key-ok { background: var(--teal-200); border: 2px solid var(--teal-800); }
+.key-bad { background: rgb(162 52 31 / 0.18); border: 2px solid var(--brick); margin-left: 0.6rem; }
+
+/* B9: hint that the mobile nav scrolls */
+@media (max-width: 959px) {
+  .site-nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+}
+
+/* B10: sticky header on desktop */
+@media (min-width: 960px) {
+  html { scroll-padding-top: 6rem; }
+  .site-header { position: sticky; top: 0; z-index: 40; background: rgb(251 245 233 / 0.96); backdrop-filter: blur(6px); }
 }

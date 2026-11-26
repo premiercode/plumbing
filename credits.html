@@ -7,25 +7,33 @@
 <title>Photo credits · Wrenfield Plumbing design preview</title>
 <style>
   :root { color-scheme: light; }
-  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2329; background: #f6f5f2; }
-  .bar { background: #1d2329; color: #fff; padding: .6rem 1rem; font-size: .9rem; text-align: center; }
+  @media (min-width: 1800px) { html { font-size: 112.5%; } }
+  @media (min-width: 2400px) { html { font-size: 137.5%; } }
+  body { margin: 0; font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2329; background: #f6f5f2; }
+  .bar { margin: 0; background: #1d2329; color: #fff; padding: .6rem 1rem; font-size: .9rem; text-align: center; }
   main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 6rem; }
   h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin: 1rem 0 .5rem; }
   a { color: #0b5cad; }
   a:focus-visible { outline: 3px solid #0b5cad; outline-offset: 2px; }
-  ul { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
-  li { display: flex; gap: 1rem; align-items: center; background: #fff; border: 1px solid #ddd9d0; border-radius: 8px; padding: .75rem; }
-  li img { width: 120px; height: 80px; object-fit: cover; border-radius: 4px; flex: none; }
-  @media (max-width: 480px) { li { flex-direction: column; align-items: flex-start; } li img { width: 100%; height: 140px; } }
+  .back { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; padding: 0; list-style: none; }
+  .back a { display: inline-block; padding: .5rem 0; min-height: 44px; box-sizing: border-box; }
+  ul.credits { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
+  .credits li { display: flex; gap: 1rem; align-items: center; background: #fff; border: 1px solid #ddd9d0; border-radius: 8px; padding: .75rem; }
+  .credits img { width: 7.5rem; height: 5rem; object-fit: cover; border-radius: 4px; flex: none; }
+  @media (max-width: 480px) { .credits li { flex-direction: column; align-items: flex-start; } .credits img { width: 100%; height: 140px; } }
 </style>
 </head>
 <body>
 <p class="bar">Design preview. Wrenfield Plumbing is a fictional company made for this demo.</p>
 <main>
-  <p><a href="option-a/">Back to the design preview</a></p>
+  <nav aria-label="Back to the design options"><ul class="back">
+    <li><a href="option-a/index.html">Back to Option A</a></li>
+    <li><a href="option-b/index.html">Back to Option B</a></li>
+    <li><a href="option-c/index.html">Back to Option C</a></li>
+  </ul></nav>
   <h1>Photo credits</h1>
   <p>Every photo in this design preview is royalty-free stock from Unsplash or Pexels. Both licenses allow commercial use without attribution; we credit each photographer anyway. The photos do not show Wrenfield Plumbing's work, staff, customers or service area.</p>
-  <ul>
+  <ul class="credits">
       <li>
         <img src="assets/img/copper-tee-dark-closeup-800.webp" alt="" width="160" height="107" loading="lazy">
         <div><strong>Copper supply pipe joined at a tee fitting against a dark background</strong><br>
@@ -37,12 +45,6 @@
         <div><strong>Curved copper pipe casting a soft shadow on a warm wall</strong><br>
         Photo by <a href="https://unsplash.com/@savvas_sourmaidis">Savvas Sourmaidis</a> on <a href="https://unsplash.com/photos/Ez0S4C8bzUk">Unsplash</a>.
         License: <a href="https://unsplash.com/license">Unsplash License</a>.</div>
-      </li>
-      <li>
-        <img src="assets/img/copper-couplings-row-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Row of new copper pipe couplings</strong><br>
-        Photo by <a href="https://www.pexels.com/@nic-scrollstoppingphotos/">Nic Wood</a> on <a href="https://www.pexels.com/photo/copper-pluming-fitting-28169591/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
       </li>
       <li>
         <img src="assets/img/brass-faucet-handle-dark-800.webp" alt="" width="160" height="107" loading="lazy">
@@ -69,12 +71,6 @@
         License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
       </li>
       <li>
-        <img src="assets/img/gloved-hands-threading-fitting-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Gloved hands threading a steel pipe fitting beside two pipe wrenches</strong><br>
-        Photo by <a href="https://www.pexels.com/@sejio402">Sergei Starostin</a> on <a href="https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
-      </li>
-      <li>
         <img src="assets/img/water-heater-tank-hands-pliers-800.webp" alt="" width="160" height="107" loading="lazy">
         <div><strong>Hand tightening a water heater supply connection with pliers</strong><br>
         Photo by <a href="https://unsplash.com/@gottapics">Marian Florinel Condruz</a> on <a href="https://unsplash.com/photos/C-oYJoIfgCs">Unsplash</a>.
@@ -93,30 +89,6 @@
         License: <a href="https://unsplash.com/license">Unsplash License</a>.</div>
       </li>
       <li>
-        <img src="assets/img/wrench-in-steel-sink-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Wrench resting on the edge of a wet stainless steel sink</strong><br>
-        Photo by <a href="https://www.pexels.com/@aksioart">Konstantin Mishchenko</a> on <a href="https://www.pexels.com/photo/a-spanner-on-stainless-steel-sink-10961064/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
-      </li>
-      <li>
-        <img src="assets/img/toilet-flush-lever-hand-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Hand pressing the flush lever on a white toilet tank</strong><br>
-        Photo by <a href="https://www.pexels.com/@miriam-alonso/">Miriam Alonso</a> on <a href="https://www.pexels.com/photo/hand-flushing-toilet-7622581/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
-      </li>
-      <li>
-        <img src="assets/img/sink-drain-closeup-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Close-up of a stainless steel sink drain strainer</strong><br>
-        Photo by <a href="https://unsplash.com/@outsideclick">Daniel Dan</a> on <a href="https://unsplash.com/photos/DqC8-L5oNlo">Unsplash</a>.
-        License: <a href="https://unsplash.com/license">Unsplash License</a>.</div>
-      </li>
-      <li>
-        <img src="assets/img/plunger-red-top-view-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Red rubber plunger viewed from above on a plain background</strong><br>
-        Photo by <a href="https://www.pexels.com/@izafi">Doğan Alpaslan Demir</a> on <a href="https://www.pexels.com/photo/top-view-of-toilet-plunger-26492611/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
-      </li>
-      <li>
         <img src="assets/img/water-deep-blue-ripple-800.webp" alt="" width="160" height="107" loading="lazy">
         <div><strong>Deep blue water rippling in soft waves</strong><br>
         Photo by <a href="https://unsplash.com/@toasteronyourleft">Vansh Juneja</a> on <a href="https://unsplash.com/photos/RtPFXUabsBA">Unsplash</a>.
@@ -127,12 +99,6 @@
         <div><strong>Dark blue water surface catching small points of light</strong><br>
         Photo by <a href="https://unsplash.com/@greg_rosenke">Greg Rosenke</a> on <a href="https://unsplash.com/photos/mBCsft4274I">Unsplash</a>.
         License: <a href="https://unsplash.com/license">Unsplash License</a>.</div>
-      </li>
-      <li>
-        <img src="assets/img/suburban-neighborhood-aerial-800.webp" alt="" width="160" height="107" loading="lazy">
-        <div><strong>Aerial view of a tree-lined suburban neighborhood</strong><br>
-        Photo by <a href="https://www.pexels.com/@jeswin/">Jeswin Thomas</a> on <a href="https://www.pexels.com/photo/bird-s-eye-view-of-houses-4036300/">Pexels</a>.
-        License: <a href="https://www.pexels.com/license/">Pexels License</a>.</div>
       </li>
   </ul>
 </main>
