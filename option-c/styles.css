@@ -608,9 +608,11 @@ figcaption {
   position: absolute;
   left: 0;
   top: 0.95rem;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.2rem;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.05rem;
+  font-variant-numeric: lining-nums tabular-nums;
   color: var(--copper-text);
 }
 .steps__list strong { color: #fff; font-weight: 700; }
@@ -646,6 +648,7 @@ figcaption {
 .heater .fig { color: var(--ink-copper); }
 
 .heater__grid { display: grid; gap: 2.5rem; }
+.heater__lead { display: grid; gap: 2.5rem; }
 .heater__head { display: grid; gap: 0.75rem; }
 .heater__dek {
   font-family: var(--serif);
@@ -725,10 +728,9 @@ figcaption {
     gap: 2rem clamp(2rem, 3vw, 3.5rem);
     align-items: start;
   }
-  .heater__head { grid-column: 1 / span 5; grid-row: 1; }
+  .heater__lead { grid-column: 1 / span 5; grid-row: 1 / span 2; display: grid; gap: 2rem; align-content: start; }
   .heater .section__title { font-size: clamp(2.5rem, 3.6vw, 3.75rem); }
   .heater__figure img { aspect-ratio: 5 / 4; object-position: 50% 35%; }
-  .heater__figure { grid-column: 1 / span 5; grid-row: 2; }
   .heater__body { grid-column: 7 / span 6; grid-row: 1 / span 2; }
 }
 
@@ -833,8 +835,9 @@ figcaption {
     align-items: start;
   }
   .membership { grid-column: 1 / span 6; grid-row: 1; }
-  .coupons { grid-column: 7 / span 6; grid-row: 1; grid-template-columns: 1fr; align-self: start; }
-  .plan__grid .fineprint { grid-column: 7 / span 6; grid-row: 1; align-self: end; margin: 0; }
+  .plan__offers { grid-column: 7 / span 6; grid-row: 1; align-self: start; }
+  .coupons { grid-template-columns: 1fr; }
+
   .coupon { display: grid; grid-template-columns: 9rem 1fr; align-items: center; gap: 1rem; padding-right: 6rem; }
   .coupon__value { margin: 0; }
   .terms { grid-template-columns: repeat(5, 1fr); column-gap: 2rem; }
