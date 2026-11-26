@@ -213,7 +213,7 @@
   }
   .hero__grid {
     display: grid; gap: 2.5rem; align-items: center;
-    padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2rem, 4vw, 3rem);
+    padding-block: clamp(1.25rem, 7vw, 5rem) clamp(2rem, 4vw, 3rem);
   }
   .badge {
     display: inline-flex; align-items: center; gap: 0.6rem;
@@ -222,7 +222,7 @@
     color: #ffd2b5; font: 600 0.8125rem/1.2 var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase;
   }
   .badge__dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 0 rgba(255, 107, 26, 0.7); }
-  .hero__title { margin-top: 1.5rem; font-family: var(--f-display); font-weight: 800; }
+  .hero__title { margin-top: clamp(1rem, 2vw, 1.5rem); font-family: var(--f-display); font-weight: 800; }
   .hero__lead {
     display: block; font-variation-settings: "wdth" 85; font-size: clamp(1.5rem, 3.2vw, 2.4rem);
     line-height: 1.1; letter-spacing: -0.01em; color: var(--ice);
@@ -239,11 +239,11 @@
   }
   .hero__phone:hover { color: #ffe3d1; }
   .hero__sample { margin-top: 0.85rem; font: 500 0.8125rem/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ice-2); }
-  .hero__sub { margin-top: 1.4rem; max-width: 36rem; font-size: clamp(1.0625rem, 1.4vw, 1.25rem); color: #d6e2f6; }
-  .hero__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+  .hero__sub { margin-top: clamp(1rem, 2vw, 1.4rem); max-width: 36rem; font-size: clamp(1.0625rem, 1.4vw, 1.25rem); color: #d6e2f6; }
+  .hero__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: clamp(1.25rem, 3vw, 2rem); }
   .hero__ctas .btn { flex: 1 1 15rem; }
   @media (min-width: 640px) { .hero__ctas .btn { flex: 0 0 auto; } }
-  .license { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.1rem; font: 500 0.875rem/1.3 var(--f-mono); letter-spacing: 0.03em; color: var(--ice); }
+  .license { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 0.85rem; font: 500 0.875rem/1.3 var(--f-mono); letter-spacing: 0.03em; color: var(--ice); }
   .license .ico { fill: var(--orange); }
 
   .first-steps {
@@ -281,7 +281,7 @@
     .hero__grid { grid-template-columns: minmax(0, 1fr) minmax(20rem, 25rem); gap: clamp(2rem, 4vw, 4.5rem); }
     .hero__phone { font-size: clamp(6rem, 9.4vw, 9rem); }
     .hero__ripples { left: 24%; top: 50%; }
-    .promise { justify-content: start; padding-left: 0; }
+    .promise { justify-content: end; padding-left: 0; } /* right side: keeps clear of the bottom-left switcher */
   }
 
   /* ---------- Services ---------- */
@@ -649,3 +649,11 @@
 @layer sections {
   .footer__brand { display: flex; flex-direction: column; align-items: flex-start; }
 }
+
+/* Unlayered on purpose: counters the switcher's `body > :last-of-type` padding rule (specificity 0,1,3),
+   which would otherwise add 5rem under the preview bar, header, main and skip link. Footer keeps it. */
+body > .preview-bar.preview-bar,
+body > .site-header.site-header,
+body > a.skip.skip,
+body > main#main { padding-bottom: 0; }
+body > a.skip.skip { padding: 0.75rem 1.25rem; }

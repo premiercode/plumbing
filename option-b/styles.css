@@ -210,6 +210,9 @@ strong { font-weight: 700; }
 }
 .handbill {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   background: var(--paper);
   border: 2px solid var(--teal-800);
   border-radius: var(--radius-lg);
@@ -383,7 +386,9 @@ strong { font-weight: 700; }
 .btn-outline { background: transparent; color: var(--teal-800); border-color: var(--teal-800); }
 .btn-outline:hover { background: var(--teal-50); color: var(--teal-900); }
 .btn-block { width: 100%; }
-@media (max-width: 520px) { .hero-ctas .btn { width: 100%; } }
+@media (max-width: 520px) { .hero-ctas { align-self: stretch; } .hero-ctas .btn { width: 100%; } }
+/* Small screens: CTAs come straight after the phone so the switcher pill never covers them */
+@media (max-width: 899px) { .hero-lede { order: 5; } .hero-license { order: 4; } }
 
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem); }
@@ -918,7 +923,7 @@ strong { font-weight: 700; }
 .footer-grid { display: grid; gap: var(--s-10); }
 .footer-grid p + p { margin-top: var(--s-3); }
 .footer-wordmark { font-weight: 900; font-size: 1.75rem; color: #fff; margin-bottom: var(--s-4); }
-.compliance { line-height: 1.7; border-left: 3px solid var(--marigold); padding-left: var(--s-4); }
+.compliance { font-size: 1.0625rem; line-height: 1.7; border-left: 3px solid var(--marigold); padding-left: var(--s-4); }
 .footer-head { font-size: 1.125rem; color: var(--marigold-soft); margin: 0 0 var(--s-3); }
 .footer-head:not(:first-child) { margin-top: var(--s-6); }
 .social { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); margin-bottom: var(--s-6); }
@@ -991,4 +996,22 @@ strong { font-weight: 700; }
 @media print {
   .preview-bar, .site-nav, .float-call, .pipe-run { display: none; }
   body { background: #fff; }
+}
+
+/* ---------- Counter the switcher's `body > :last-of-type` bottom padding (keep it on the footer only) ---------- */
+body > .preview-bar.preview-bar { padding-bottom: 0.55rem; }
+body > .site-header.site-header,
+body > main#top.main-top,
+body > main#top { padding-bottom: 0; }
+body > .sprite.sprite { padding: 0; }
+body > a.float-call.float-call { padding: 0; }
+
+/* Small screens: tighten the hero so the license line clears the switcher pill on a 740px-tall screen */
+@media (max-width: 899px) {
+  .hero-grid { padding-top: var(--s-4); }
+  .handbill { padding-top: var(--s-5); }
+  .hero-title { margin-top: var(--s-3); }
+  .hero-ctas { margin-top: var(--s-4); gap: var(--s-2); }
+  .hero-ctas .btn-lg { min-height: 52px; }
+  .hero-license { margin-top: var(--s-2); padding-top: var(--s-2); }
 }
