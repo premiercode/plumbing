@@ -1,0 +1,681 @@
+<!--
+  PITCH NOTE (Option B: Neighborhood shop)
+  Concept: a warm, family-shop homepage, like a well-made hardware store sign or printed handbill, where
+  hand-drawn line illustrations and a cream-and-teal palette make an honest local plumber feel approachable.
+  Look first at: the hero "handbill" with the phone number as the headline and the license right beside the
+  call button, then the "While you wait" notecard (gas warning first) and the tank-vs-tankless drawing.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Wrenfield Plumbing | Fort Worth plumber, emergency line answered 24/7 (design preview)</title>
+  <meta name="description" content="Design preview for a fictional Fort Worth plumber: leak, drain, water heater and slab leak help, with an emergency line answered 24/7. Sample details only.">
+  <meta name="theme-color" content="#0b4f53">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Inline icon set: simple line drawings, drawn for this page -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 48 48"><path d="M24 6c6 9 12 16 12 23a12 12 0 0 1-24 0c0-7 6-14 12-23z"/><path d="M18 30a6 6 0 0 0 5 6"/></symbol>
+    <symbol id="i-burst" viewBox="0 0 48 48"><path d="M4 16h15l3 4-3 4 3 4H4M44 16H27l-3 4 3 4-3 4h20"/><path d="M22 34c0 3-2 4-2 6M27 35v4M24 41v3"/></symbol>
+    <symbol id="i-drain" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><path d="M24 15v18M15 24h18M18 18l12 12M30 18 18 30"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 48 48"><path d="M4 34h8c4 0 6-2 6-6v-2"/><rect x="14" y="10" width="20" height="16" rx="3"/><circle cx="24" cy="18" r="4.5"/><path d="M34 15l8-4v14l-8-4"/></symbol>
+    <symbol id="i-pex" viewBox="0 0 48 48"><path d="M6 42c0-14 8-18 18-18s18-4 18-18"/><path d="M13 42c0-9 4-12 11-12s14-3 18-10" opacity=".55"/><path d="M4 42h12M36 6h10"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 48 48"><path d="M24 5c2 7 11 11 11 22a11 11 0 0 1-22 0c0-6 3-9 5-12 1 4 3 6 5 6-1-6 0-11 1-16z"/><path d="M24 31c2 2 3 3 3 5a3 3 0 0 1-6 0c0-2 1-3 3-5z"/></symbol>
+    <symbol id="i-faucet" viewBox="0 0 48 48"><path d="M6 22h22a8 8 0 0 1 8 8v3"/><path d="M6 30h14"/><path d="M18 22v-8M12 14h12"/><path d="M36 39v2M36 45v.5"/></symbol>
+    <symbol id="i-softener" viewBox="0 0 48 48"><rect x="12" y="10" width="16" height="32" rx="8"/><path d="M20 10V5h10v6M12 24h16"/><circle cx="20" cy="31" r="1.4"/><circle cx="17" cy="35" r="1.4"/><circle cx="23" cy="35" r="1.4"/><path d="M34 18c2 3 4 5 4 8a4 4 0 0 1-8 0c0-3 2-5 4-8z"/></symbol>
+    <symbol id="i-heater" viewBox="0 0 48 48"><rect x="13" y="9" width="22" height="34" rx="6"/><path d="M19 9V3M29 9V3M13 17h22"/><circle cx="24" cy="32" r="3.5"/></symbol>
+    <symbol id="i-house" viewBox="0 0 48 48"><path d="M6 23 24 8l18 15"/><path d="M11 20v12h26V20"/><path d="M3 32h42v5H3z"/><path d="M9 43h30"/><path d="M26 43c0 2-1 3-1 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 48 48"><path d="M31 6a10 10 0 0 0-9 13L7 34a4 4 0 0 0 6 6l15-15a10 10 0 0 0 13-9l-6 5-6-1-1-6z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  </defs>
+</svg>
+
+<div class="preview-bar" role="note">
+  <p><strong>Design preview.</strong> Wrenfield Plumbing is a fictional company. Phone, prices, license numbers and reviews are samples.</p>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top" aria-label="Wrenfield Plumbing, back to top">
+      <span class="wordmark-name">Wrenfield</span>
+      <span class="wordmark-trade">Plumbing</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections on this page">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#while-you-wait">While you wait</a></li>
+        <li><a href="#water-heaters">Water heaters</a></li>
+        <li><a href="#plan">Plan &amp; offers</a></li>
+        <li><a href="#contact">Service area</a></li>
+      </ul>
+    </nav>
+    <a class="header-phone" href="tel:+18175550143">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span>(817) 555-0143</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="handbill">
+        <p class="badge-247">
+          <span class="dot" aria-hidden="true"></span>
+          Emergency line answered 24/7
+        </p>
+        <h1 id="hero-title" class="hero-title">Plumbing trouble at home? <span>Give us a call.</span></h1>
+
+        <div class="hero-phone-block">
+          <a class="hero-phone" href="tel:+18175550143" aria-label="Call (817) 555-0143">
+            <span class="hero-phone-number">(817) 555-0143</span>
+          </a>
+          <p class="hand-note" aria-hidden="true">day or night, the line is answered</p>
+          <p class="sample-label">Sample number</p>
+        </div>
+
+        <p class="hero-lede">Leaks, no hot water, a backed-up drain, a slab leak you suspect. Tell us what's going on and we'll get it sorted. Upfront flat-rate pricing: you approve the price before work starts. <span class="tag">Sample</span></p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="tel:+18175550143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            Call now for 24/7 service
+          </a>
+          <a class="btn btn-outline btn-lg" href="#request">Schedule online</a>
+        </div>
+        <!-- PLACEHOLDER: license number -->
+        <p class="hero-license">
+          <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+          Licensed RMP M-00000 (sample)
+        </p>
+      </div>
+
+      <div class="hero-art">
+        <div class="arch">
+          <img src="../assets/img/hands-faucet-running-water-800.webp"
+               srcset="../assets/img/hands-faucet-running-water-800.webp 800w, ../assets/img/hands-faucet-running-water-1600.webp 1600w"
+               sizes="(min-width: 900px) 34vw, 70vw"
+               width="800" height="1200"
+               alt="Hand turning on a kitchen faucet with water splashing over a glass"
+               fetchpriority="high">
+        </div>
+        <svg class="pipe-run draw" viewBox="0 0 500 600" aria-hidden="true" focusable="false">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path class="pipe-outer" pathLength="1" d="M474 0 V540 Q474 586 428 586 H72 Q26 586 26 540 V404 Q26 380 50 380 H58 Q80 380 80 402 V410"/>
+            <path class="pipe-inner" pathLength="1" d="M474 0 V540 Q474 586 428 586 H72 Q26 586 26 540 V404 Q26 380 50 380 H58 Q80 380 80 402 V410"/>
+          </g>
+          <g class="valve">
+            <rect x="460" y="196" width="28" height="30" rx="4" class="fitting"/>
+            <path d="M474 196 V176" class="stem"/>
+            <g class="wheel-g">
+              <circle cx="474" cy="164" r="20" class="wheel"/>
+              <path d="M474 146 V182 M456 164 H492 M461 151 L487 177 M487 151 L461 177" class="spokes"/>
+              <circle cx="474" cy="164" r="4" class="hub"/>
+            </g>
+          </g>
+          <rect x="250" y="577" width="22" height="18" rx="3" class="fitting"/>
+          <rect x="17" y="470" width="18" height="22" rx="3" class="fitting"/>
+          <path class="drip" d="M80 428c4 6 8 10 8 15a8 8 0 0 1-16 0c0-5 4-9 8-15z"/>
+        </svg>
+        <p class="hero-caption">Kitchen faucet running over a glass</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section services" aria-labelledby="services-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">what we fix</p>
+        <h2 id="services-title">Nine things we do, and do every day</h2>
+        <p class="section-intro">Slab leaks and water heaters are what North Texas homes call us about most, so they get top billing. <span class="tag">Sample</span></p>
+      </header>
+
+      <div class="featured">
+        <article class="feature-card">
+          <div class="feature-art">
+            <svg class="illus draw" viewBox="0 0 320 200" role="img" aria-labelledby="slab-ill-t">
+              <title id="slab-ill-t">Drawing of a house on a concrete slab with a leaking water line underneath</title>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ln soil" d="M0 176 q10-6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+                <path class="ln soil" d="M10 192 q10-6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+                <path class="ln" pathLength="1" d="M40 64 L160 14 L280 64"/>
+                <path class="ln" pathLength="1" d="M56 58 V118 H264 V58"/>
+                <path class="ln" pathLength="1" d="M140 118 V82 H176 V118"/>
+                <path class="ln" pathLength="1" d="M78 76 h36 v26 h-36 z M96 76 v26"/>
+                <path class="ln" pathLength="1" d="M206 76 h36 v26 h-36 z M224 76 v26"/>
+                <path class="slab" d="M20 118 H300 V136 H20 Z"/>
+                <path class="ln hatch" d="M40 136 l10-18 M70 136 l10-18 M100 136 l10-18 M130 136 l10-18 M160 136 l10-18 M190 136 l10-18 M220 136 l10-18 M250 136 l10-18 M280 136 l10-18"/>
+                <path class="pipe-o" pathLength="1" d="M0 154 H320"/>
+                <path class="pipe-i" pathLength="1" d="M0 154 H320"/>
+                <path class="ln crack" d="M186 147 l-4 7 5 3 -4 6"/>
+              </g>
+              <path class="drop" d="M196 164c3 5 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6 6-11z"/>
+              <path class="drop" d="M178 168c2 3 4 5 4 7a4 4 0 0 1-8 0c0-2 2-4 4-7z"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <p class="kicker">Most-called</p>
+            <h3>Slab leak detection and repair</h3>
+            <p>A slab leak is a leak in a water line under your home's concrete foundation. Watch for warm or damp spots on the floor, running water you can hear when nothing is on, an unusually high water bill, low water pressure or new cracks.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-art">
+            <svg class="illus draw" viewBox="0 0 320 200" role="img" aria-labelledby="wh-ill-t">
+              <title id="wh-ill-t">Drawing of a tank water heater beside a wall-mounted tankless water heater</title>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ln" pathLength="1" d="M70 44 V14 H50 M110 44 V22 Q110 10 122 10 H140"/>
+                <rect class="ln body" pathLength="1" x="46" y="44" width="88" height="140" rx="20"/>
+                <path class="ln" pathLength="1" d="M46 64 H134"/>
+                <rect class="label" x="66" y="80" width="48" height="30" rx="4"/>
+                <path class="ln thin" d="M74 90 h32 M74 100 h22"/>
+                <rect class="ln" pathLength="1" x="72" y="134" width="36" height="32" rx="5"/>
+                <circle class="ln" cx="90" cy="150" r="7"/>
+                <path class="ln" d="M62 184 v10 M118 184 v10"/>
+                <path class="ln" pathLength="1" d="M232 40 V18"/>
+                <rect class="ln body" pathLength="1" x="196" y="40" width="74" height="104" rx="12"/>
+                <rect class="screen" x="212" y="62" width="42" height="22" rx="4"/>
+                <path class="ln thin" d="M220 104 h26 M220 114 h26 M220 124 h26"/>
+                <path class="ln" pathLength="1" d="M212 144 V190 M233 144 V190 M254 144 V190"/>
+                <path class="ln dashed" d="M168 20 V196"/>
+              </g>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <p class="kicker">Most-called</p>
+            <h3>Water heaters: tank and tankless</h3>
+            <p>Repair and replacement for both kinds. We pull the City of Fort Worth permit and schedule the inspection on every water heater replacement. <span class="tag">Sample</span> <a class="text-link" href="#water-heaters">Repair or replace? Read the guide</a></p>
+          </div>
+        </article>
+      </div>
+
+      <ul class="service-list" role="list">
+        <li class="service service-urgent">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-burst"/></svg>
+          <div>
+            <h3>Emergency leak and burst-pipe repair</h3>
+            <p>Shut off the water, then call. The emergency line is answered 24/7, and there's no after-hours surcharge. <span class="tag tag-light">Sample</span></p>
+          </div>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-drain"/></svg>
+          <div>
+            <h3>Drain cleaning and hydro-jetting</h3>
+            <p>Hydro-jetting uses high-pressure water to scour grease and debris from drain lines.</p>
+          </div>
+        </li>
+        <li class="service service-photo">
+          <figure>
+            <img src="../assets/img/sink-drain-closeup-800.webp"
+                 srcset="../assets/img/sink-drain-closeup-800.webp 800w, ../assets/img/sink-drain-closeup-1600.webp 1600w"
+                 sizes="(min-width: 900px) 28vw, 90vw"
+                 width="800" height="583" loading="lazy"
+                 alt="Close-up of a stainless steel sink drain strainer">
+            <figcaption>Stainless sink drain strainer</figcaption>
+          </figure>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-camera"/></svg>
+          <div>
+            <h3>Sewer camera inspection and line repair</h3>
+            <p>A camera shows where a clog, root or break is before anyone digs. Fort Worth homeowners own the sewer line from the house to the city main.</p>
+          </div>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-pex"/></svg>
+          <div>
+            <h3>Whole-home repiping (PEX)</h3>
+            <p>PEX is flexible plastic water pipe that doesn't rust like metal pipe and needs no soldering.</p>
+          </div>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-flame"/></svg>
+          <div>
+            <h3>Gas line repair and leak detection</h3>
+            <p>By licensed plumbers. In most Fort Worth homes, Atmos Energy does not maintain gas lines on your side of the meter, so buried gas piping should be checked periodically for leaks.</p>
+          </div>
+        </li>
+        <li class="service service-photo">
+          <figure>
+            <img src="../assets/img/pex-manifold-red-supply-800.webp"
+                 srcset="../assets/img/pex-manifold-red-supply-800.webp 800w, ../assets/img/pex-manifold-red-supply-1600.webp 1600w"
+                 sizes="(min-width: 900px) 28vw, 90vw"
+                 width="800" height="732" loading="lazy"
+                 alt="White PEX lines connected to a chrome manifold">
+            <figcaption>PEX lines at a chrome manifold</figcaption>
+          </figure>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-faucet"/></svg>
+          <div>
+            <h3>Fixtures: toilets, faucets, disposals</h3>
+            <p>Toilets, faucets and garbage disposals repaired or replaced.</p>
+          </div>
+        </li>
+        <li class="service">
+          <svg class="svc-icon" aria-hidden="true"><use href="#i-softener"/></svg>
+          <div>
+            <h3>Water softeners, filtration and backflow testing</h3>
+            <!-- PLACEHOLDER: backflow tester license -->
+            <p>A softener swaps hardness minerals for sodium using resin beads recharged with salt. Backflow testing by a TCEQ-licensed tester, license BP00000 (sample).</p>
+          </div>
+        </li>
+      </ul>
+
+      <!-- PLACEHOLDER: warranty, financing and pricing terms -->
+      <div class="promises" aria-label="How we work (sample terms)">
+        <p class="promises-title">How we work <span class="tag">Sample terms</span></p>
+        <ul role="list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Upfront flat-rate pricing: you approve the price before work starts</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No after-hours surcharge</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>1-year workmanship warranty on labor</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Financing available on approved credit</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHILE YOU WAIT ============ -->
+  <section id="while-you-wait" class="section wait" aria-labelledby="wait-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">a note from your plumber</p>
+        <h2 id="wait-title">While you wait: shut the water off</h2>
+        <p class="section-intro">Good to read now, before anything goes wrong. Find your valves, test them, and make sure everyone at home knows where they are.</p>
+      </header>
+
+      <div class="gas-warning" role="note" aria-labelledby="gas-title">
+        <svg class="gas-icon" aria-hidden="true"><use href="#i-flame"/></svg>
+        <div>
+          <h3 id="gas-title">Smell gas? Leave the house first.</h3>
+          <p>Then, from a safe distance, call <strong>911</strong> and your gas utility's 24-hour leak line, <strong class="nowrap">123-555-1234</strong> (sample number). Hissing near a gas appliance is also a warning sign; don't rely on smell alone.</p>
+        </div>
+      </div>
+
+      <div class="wait-grid">
+        <article class="notecard">
+          <h3><span class="step-badge" aria-hidden="true">1</span> Shut off the main water</h3>
+          <figure class="shutoff-figure">
+            <svg class="illus draw" viewBox="0 0 360 150" role="img" aria-labelledby="shut-ill-t">
+              <title id="shut-ill-t">Diagram: the city meter box near the street, then your private shutoff valve on the house side of the meter, then the house</title>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path class="ln thin" d="M0 52 H360"/>
+                <path class="ln" pathLength="1" d="M262 52 V20 L300 0 L338 20 V52"/>
+                <rect class="lid" x="38" y="44" width="84" height="12" rx="3"/>
+                <path class="ln thin" d="M42 56 V82 M118 56 V82"/>
+                <path class="pipe-o" pathLength="1" d="M0 104 H300 V52"/>
+                <path class="pipe-i" pathLength="1" d="M0 104 H300 V52"/>
+                <circle class="meter" cx="80" cy="104" r="15"/>
+                <rect class="valve-body" x="174" y="92" width="28" height="24" rx="5"/>
+                <path class="lever" d="M188 92 V72 H222"/>
+              </g>
+              <text x="80" y="140" text-anchor="middle" class="svg-label">City meter: hands off</text>
+              <text x="196" y="140" text-anchor="middle" class="svg-label strong">Your valve</text>
+              <text x="300" y="44" text-anchor="middle" class="svg-label">Home</text>
+            </svg>
+          </figure>
+          <ol class="steps">
+            <li>In Fort Worth, shut the water off at your <strong>private shutoff valve, on your side of the meter box</strong>. The city's plumbing code has long required one.</li>
+            <li>The water meter belongs to the city. Don't handle the meter; you may be charged for damage to it or its antenna.</li>
+            <li>Can't find the valve, or it won't turn? Call the city's 24/7 water emergency line, <strong class="nowrap">123-555-1234</strong> (sample number), to have the water turned off, then call us at <a href="tel:+18175550143" class="nowrap">(817) 555-0143</a>.</li>
+          </ol>
+          <p class="hand-tip">Don't know where yours is? Fort Worth urges you to have a plumber locate it. We'll find and tag it on any visit. <span class="tag">Sample</span></p>
+        </article>
+
+        <article class="notecard">
+          <h3><span class="step-badge" aria-hidden="true">2</span> Shut off the water heater</h3>
+          <div class="heater-steps">
+            <div class="heater-step">
+              <h4>Electric heater</h4>
+              <p>Switch off its breaker at the panel. If you can't tell which one, switch off the main breaker. Don't touch wet parts near the heater until the power is off.</p>
+            </div>
+            <div class="heater-step">
+              <h4>Gas heater</h4>
+              <p>Turn the gas valve on the pipe feeding the heater so the handle sits across the pipe. Follow the label on your heater for the gas control knob.</p>
+            </div>
+            <div class="heater-step heater-step-then">
+              <h4>Then, for both</h4>
+              <p>Close the cold-water valve on the pipe at the top of the tank, turning clockwise until it stops. No valve? Close the home's main shutoff.</p>
+            </div>
+          </div>
+          <figure class="wait-photo">
+            <img src="../assets/img/wrench-in-steel-sink-800.webp"
+                 srcset="../assets/img/wrench-in-steel-sink-800.webp 800w, ../assets/img/wrench-in-steel-sink-1600.webp 1600w"
+                 sizes="(min-width: 900px) 20vw, 80vw"
+                 width="800" height="1067" loading="lazy"
+                 alt="Wrench resting on the edge of a wet stainless steel sink">
+            <figcaption>A wrench on a wet steel sink</figcaption>
+          </figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WATER HEATER GUIDE ============ -->
+  <section id="water-heaters" class="section heaters" aria-labelledby="heaters-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">the honest answer</p>
+        <h2 id="heaters-title">Repair or replace your water heater?</h2>
+        <p class="section-intro">A short guide so you know what you're looking at before anyone quotes you.</p>
+      </header>
+
+      <div class="lifespan">
+        <div class="life-card">
+          <svg class="life-icon" aria-hidden="true"><use href="#i-heater"/></svg>
+          <p class="life-num">8–12 <span>years</span></p>
+          <p>How long a traditional tank water heater typically lasts.</p>
+        </div>
+        <div class="life-card">
+          <svg class="life-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="24" height="26" rx="4"/><rect x="17" y="13" width="14" height="6" rx="1.5"/><path d="M18 34v9M24 34v9M30 34v9M24 8V4"/></g></svg>
+          <p class="life-num">about 20 <span>years</span></p>
+          <p>The life expectancy of a tankless water heater.</p>
+        </div>
+      </div>
+
+      <div class="heater-grid">
+        <div class="heater-main">
+          <h3>Warning signs</h3>
+          <ul class="checklist" role="list">
+            <li>Rumbling, banging or popping</li>
+            <li>Any leak around the unit</li>
+            <li>Water that won't stay hot</li>
+            <li>Less hot-water flow</li>
+            <li>Repair costs nearing the cost of a new one</li>
+          </ul>
+
+          <h3>Where is it leaking?</h3>
+          <p>A leak from the <strong>base of the tank</strong> usually means the tank has corroded through and needs replacing. Leaks at the <strong>relief valve, drain valve or top fittings</strong> are often repairable.</p>
+
+          <h3>Fort Worth water is hard on heaters</h3>
+          <p>Fort Worth tap water measured about 6–9 grains per gallon of hardness in the city's 2025 data, which the city says is usually hard enough to coat the inside of metal pipes and fixtures. Heated hard water leaves scale in the bottom of the tank.</p>
+        </div>
+
+        <aside class="heater-side">
+          <figure class="heater-photo">
+            <img src="../assets/img/water-heater-tank-hands-pliers-800.webp"
+                 srcset="../assets/img/water-heater-tank-hands-pliers-800.webp 800w, ../assets/img/water-heater-tank-hands-pliers-1600.webp 1600w"
+                 sizes="(min-width: 900px) 30vw, 90vw"
+                 width="800" height="518" loading="lazy"
+                 alt="Hand tightening a water heater supply connection with pliers">
+            <figcaption>Tightening a water heater supply connection</figcaption>
+          </figure>
+          <div class="sticky-note">
+            <h3>How old is yours?</h3>
+            <p>Your heater's age is coded in its serial number, and every brand codes it differently. Send us a photo of the label at <a href="mailto:hello@example.com">hello@example.com</a> and we'll tell you. <span class="tag">Sample</span></p>
+          </div>
+          <p class="permit-line"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Replacing a water heater in Fort Worth requires a city plumbing permit. We pull it and schedule the inspection on every replacement. <span class="tag">Sample</span></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLAN AND OFFERS ============ -->
+  <section id="plan" class="section plan" aria-labelledby="plan-title">
+    <div class="wrap">
+      <header class="section-head section-head-light">
+        <p class="eyebrow">for the regulars</p>
+        <h2 id="plan-title">A yearly plan, and a few offers</h2>
+      </header>
+
+      <div class="plan-grid">
+        <!-- PLACEHOLDER: plan name, price and benefits -->
+        <article class="plan-card">
+          <p class="plan-kicker">Membership <span class="tag">Sample</span></p>
+          <h3>Home Plumbing Plan</h3>
+          <p class="plan-price"><span class="amount">$149</span> per year <span class="tag">Sample</span></p>
+          <ul class="plan-list" role="list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>One annual whole-home plumbing inspection</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Tank water heater flush, once a year</li>
+            <li class="plan-highlight"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Annual slab leak check:</strong> a meter test for hidden leaks</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Priority scheduling for members</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>10% off repairs</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Never an after-hours fee</li>
+          </ul>
+          <a class="btn btn-primary" href="tel:+18175550143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            Call to join: (817) 555-0143
+          </a>
+        </article>
+
+        <!-- PLACEHOLDER: coupons and fine print -->
+        <div class="coupons">
+          <article class="coupon">
+            <p class="coupon-value">$50 off</p>
+            <p class="coupon-text">any repair of $250 or more</p>
+            <span class="tag">Sample</span>
+          </article>
+          <article class="coupon">
+            <svg class="coupon-art" viewBox="0 0 120 70" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="30" cy="35" r="22"/><circle cx="30" cy="35" r="12"/><circle cx="30" cy="35" r="3"/>
+                <path d="M52 35 C70 35 70 55 86 55 S104 40 104 30"/>
+                <path d="M104 30 c-6 0 -6 -6 0 -6 s6 6 0 6 M104 24 c-5 0 -5 -5 0 -5"/>
+                <path d="M30 13 V4 h14"/>
+              </g>
+            </svg>
+            <p class="coupon-value">$89 drain clearing</p>
+            <p class="coupon-text">at an accessible cleanout</p>
+            <span class="tag">Sample</span>
+          </article>
+          <article class="coupon">
+            <p class="coupon-value">Free second opinion</p>
+            <p class="coupon-text">on a water heater replacement quote</p>
+            <span class="tag">Sample</span>
+          </article>
+          <figure class="plunger">
+            <img src="../assets/img/plunger-red-top-view-800.webp"
+                 srcset="../assets/img/plunger-red-top-view-800.webp 800w, ../assets/img/plunger-red-top-view-1600.webp 1600w"
+                 sizes="(min-width: 900px) 22vw, 90vw"
+                 width="800" height="534" loading="lazy"
+                 alt="Red rubber plunger viewed from above on a plain background">
+          </figure>
+        </div>
+      </div>
+      <p class="fine-print">Sample offers for this design preview. One coupon per visit.</p>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section id="reviews" class="section reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">what neighbors might say</p>
+        <h2 id="reviews-title">Reviews (Sample)</h2>
+        <p class="review-disclaimer"><strong>Sample reviews. Written for this design preview, not by real customers.</strong></p>
+      </header>
+      <!-- PLACEHOLDER: replace with real reviews -->
+      <ul class="review-list" role="list">
+        <li>
+          <blockquote>
+            <p>Our water heater quit in the morning, and we had hot water again that same day.</p>
+          </blockquote>
+          <p class="byline">Homeowner (sample)</p>
+        </li>
+        <li>
+          <blockquote>
+            <p>They explained the price before touching anything, and the bill matched it exactly.</p>
+          </blockquote>
+          <p class="byline">Homeowner (sample)</p>
+        </li>
+        <li>
+          <blockquote>
+            <p>Honest about our slab leak. They showed us what was going on and what it needed, with no upsell.</p>
+          </blockquote>
+          <p class="byline">Homeowner (sample)</p>
+        </li>
+        <li>
+          <blockquote>
+            <p>I called late at night with water on the floor. The person on the phone calmly walked me through shutting off the water before the tech arrived.</p>
+          </blockquote>
+          <p class="byline">Homeowner (sample)</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE AREA + CONTACT ============ -->
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-call">
+        <p class="eyebrow">close to home</p>
+        <h2 id="contact-title">Fort Worth and nearby cities</h2>
+        <p>Service area only, based in Fort Worth, TX.</p>
+        <ul class="city-list" role="list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Fort Worth</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Benbrook</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Keller</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Haltom City</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>North Richland Hills</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Saginaw</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Burleson</li>
+        </ul>
+
+        <div class="big-call">
+          <p class="big-call-label">Water where it shouldn't be? Call now.</p>
+          <a class="big-call-number" href="tel:+18175550143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            (817) 555-0143
+          </a>
+          <p class="big-call-meta">Emergency line answered 24/7 · Licensed RMP M-00000 (sample) · Sample number</p>
+        </div>
+      </div>
+
+      <div class="form-card" id="request">
+        <h3 class="form-title">Schedule online</h3>
+        <p class="form-intro">Not an emergency? Tell us what's going on and when suits you.</p>
+        <form class="request-form" action="#" method="post" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="f-address">Address</label>
+              <input id="f-address" name="address" type="text" autocomplete="street-address">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-problem">Problem type</label>
+              <select id="f-problem" name="problem">
+                <option value="">Choose one</option>
+                <option>Leak or burst pipe</option>
+                <option>Drain or sewer</option>
+                <option>Water heater</option>
+                <option>Slab leak</option>
+                <option>Gas line</option>
+                <option>Fixture</option>
+                <option>Softener or filtration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-time">Preferred time</label>
+              <select id="f-time" name="time">
+                <option value="">No preference</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>As soon as possible</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="field leak-toggle">
+            <legend>Is water actively leaking?</legend>
+            <div class="segmented">
+              <input type="radio" id="leak-no" name="leaking" value="no" checked>
+              <label for="leak-no">No</label>
+              <input type="radio" id="leak-yes" name="leaking" value="yes">
+              <label for="leak-yes">Yes</label>
+            </div>
+          </fieldset>
+          <p class="leak-alert" role="status">
+            <svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg>
+            <span>Shut off your water now and call <a href="tel:+18175550143">(817) 555-0143</a>. <span class="tag tag-light">Sample</span></span>
+          </p>
+          <div class="field">
+            <label for="f-desc">Description</label>
+            <textarea id="f-desc" name="description" rows="4"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="f-website">Leave this field empty</label>
+            <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <!-- PLACEHOLDER: reCAPTCHA v3 -->
+          <button class="btn btn-primary btn-block" type="submit" disabled data-submit>Send request</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-compliance">
+      <p class="footer-wordmark">Wrenfield Plumbing</p>
+      <!-- PLACEHOLDER: license, registration and insurance details -->
+      <p class="compliance">
+        Wrenfield Plumbing (fictional demo company)<br>
+        Responsible Master Plumber: Jordan Example, License M-00000 (sample)<br>
+        Regulated by the Texas State Board of Plumbing Examiners · <a href="https://tsbpe.texas.gov" rel="noopener">tsbpe.texas.gov</a><br>
+        This is a design sample. Names, license numbers, prices and reviews are placeholders.
+      </p>
+      <p>City of Fort Worth Contractor Registration P-00000 (sample)</p>
+      <p>Insured: certificate of insurance on file with the TSBPE. Insurer details on request. (sample)</p>
+    </div>
+    <div class="footer-contact">
+      <h2 class="footer-head">Get in touch</h2>
+      <p><a href="tel:+18175550143">(817) 555-0143</a> (sample number)</p>
+      <p><a href="mailto:hello@example.com">hello@example.com</a> (sample)</p>
+      <p>Service area only, based in Fort Worth, TX</p>
+      <!-- PLACEHOLDER: hours -->
+      <h2 class="footer-head">Hours (sample)</h2>
+      <p>Emergency line answered 24/7<br>Office Mon–Sat, 7 am–6 pm</p>
+    </div>
+    <div class="footer-meta">
+      <h2 class="footer-head">Elsewhere</h2>
+      <ul class="social" role="list">
+        <!-- PLACEHOLDER: social links -->
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Nextdoor</a></li>
+        <li><a href="#">Google Business Profile</a></li>
+      </ul>
+      <p>Photos: royalty-free stock. <a href="../credits.html">Photo credits</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="float-call" href="tel:+18175550143" aria-label="Call (817) 555-0143">
+  <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+</a>
+
+<script src="main.js"></script>
+<!-- SWITCHER -->
+</body>
+</html>

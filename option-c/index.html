@@ -1,0 +1,506 @@
+<!--
+  PITCH NOTE (Option C: Craftsman copper)
+  Concept: an editorial, magazine-style homepage in dark slate, copper and brass, where the
+  phone number is set like a cover line and the trade is shown in close-up pipe-work photography.
+  Look first at: the hero (the phone number set as the headline, with the license beside it),
+  then the services "contents" page and the water heater explainer.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Wrenfield Plumbing | Fort Worth plumber, emergency line answered 24/7 (design preview)</title>
+  <meta name="description" content="Design preview for a fictional Fort Worth plumber: emergency line answered 24/7, slab leak detection, water heater repair and replacement, drains, repiping and gas line repair.">
+  <meta name="theme-color" content="#121619">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400..700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="preview-bar" role="note">
+    <p><strong>Design preview.</strong> Wrenfield Plumbing is a fictional company. The phone, prices, license numbers and reviews are samples.</p>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="wordmark" href="#top">Wrenfield <em>Plumbing</em></a>
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#services"><span class="nav__no">02</span> Services</a></li>
+          <li><a href="#wait"><span class="nav__no">03</span> While you wait</a></li>
+          <li><a href="#heater"><span class="nav__no">04</span> Water heaters</a></li>
+          <li><a href="#plan"><span class="nav__no">05</span> Plan &amp; offers</a></li>
+          <li><a href="#contact"><span class="nav__no">07</span> Schedule</a></li>
+        </ul>
+      </nav>
+      <!-- PLACEHOLDER: phone number (sample) -->
+      <a class="masthead__call" href="tel:+18175550143">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+        <span class="masthead__call-label">Call 24/7</span>
+        <span class="masthead__call-num">(817) 555-0143</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01 HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="kicker"><span class="kicker__no">No. 01</span> <span>Fort Worth, TX<span class="kicker__more"> &middot; Residential plumbing</span></span></p>
+          <h1 id="hero-title" class="hero__title">Plumbing done properly, <em>at any hour.</em></h1>
+
+          <p class="badge"><span class="badge__dot" aria-hidden="true"></span> Emergency line answered 24/7</p>
+
+          <!-- PLACEHOLDER: phone number (sample) -->
+          <a class="hero__phone" href="tel:+18175550143" aria-label="Call (817) 555-0143">
+            <span class="hero__phone-num">(817)&nbsp;555-0143</span>
+          </a>
+          <p class="hero__phone-note">Sample number. Tap to call from your phone.</p>
+
+          <div class="hero__ctas">
+            <a class="btn btn--copper" href="tel:+18175550143">Call now for 24/7 service</a>
+            <a class="btn btn--line" href="#contact">Schedule online</a>
+          </div>
+          <!-- PLACEHOLDER: RMP license number (sample) -->
+          <p class="hero__license">Licensed RMP M-00000 (sample) &middot; Upfront flat-rate pricing (sample)</p>
+        </div>
+
+        <figure class="hero__figure">
+          <div class="hero__frame">
+            <img class="hero__img" src="../assets/img/copper-tee-dark-closeup-800.webp"
+                 srcset="../assets/img/copper-tee-dark-closeup-800.webp 800w, ../assets/img/copper-tee-dark-closeup-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 38vw, 100vw"
+                 width="800" height="1200" fetchpriority="high"
+                 alt="Copper supply pipe joined at a tee fitting against a dark background">
+          </div>
+          <figcaption><span class="fig">Fig. 1</span> A copper tee fitting on a supply line.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__no">No. 02</p>
+          <h2 id="services-title" class="section__title">Contents: <em>what we fix</em></h2>
+          <p class="section__dek">Nine kinds of work, listed plainly. The two that North Texas homes call about most come first.</p>
+        </header>
+
+        <div class="services__feature">
+          <article class="feature feature--slab">
+            <p class="feature__no">I.</p>
+            <h3 class="feature__title">Slab leak detection and repair</h3>
+            <p class="feature__lede">A slab leak is a leak in a water line under your home&rsquo;s concrete foundation.</p>
+            <p>Signs to watch for: warm or damp spots on the floor, running water you can hear when nothing is on, an unusually high water bill, low water pressure, new cracks.</p>
+            <p class="feature__aside">North Texas clay soils shrink when dry and swell when wet, and researchers at the University of North Texas found that movement may play an important role in breaking underground pipes.</p>
+          </article>
+
+          <figure class="feature__figure reveal">
+            <img src="../assets/img/copper-pipes-in-wall-800.webp"
+                 srcset="../assets/img/copper-pipes-in-wall-800.webp 800w, ../assets/img/copper-pipes-in-wall-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 24vw, (min-width: 640px) 40vw, 90vw"
+                 width="800" height="1200" loading="lazy"
+                 alt="Two copper water lines running through an open wall">
+            <figcaption><span class="fig">Fig. 2</span> Two copper water lines in an open wall.</figcaption>
+          </figure>
+
+          <article class="feature feature--heater">
+            <p class="feature__no">II.</p>
+            <h3 class="feature__title">Water heaters: tank and tankless repair and replacement</h3>
+            <p class="feature__lede">Repair when it makes sense, replacement when it doesn&rsquo;t.</p>
+            <p>We pull the City of Fort Worth permit and schedule the inspection on every water heater replacement. <span class="sample">Sample</span></p>
+            <p><a class="textlink" href="#heater">Read the repair-or-replace guide</a></p>
+          </article>
+        </div>
+
+        <blockquote class="pull">
+          <p>&ldquo;Slab leaks and water heaters are what North Texas homes call us about most.&rdquo;</p>
+        </blockquote>
+
+        <ol class="toc" start="3">
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">03</span>
+            <h3 class="toc__title">Emergency leak and burst-pipe repair</h3>
+            <p class="toc__line">Active leaks and burst pipes, answered 24/7, with no after-hours surcharge (sample).</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">04</span>
+            <h3 class="toc__title">Drain cleaning and hydro-jetting</h3>
+            <p class="toc__line">Hydro-jetting uses high-pressure water to scour grease and debris from drain lines.</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">05</span>
+            <h3 class="toc__title">Sewer camera inspection and line repair</h3>
+            <p class="toc__line">A camera shows where a clog, root or break is before anyone digs. Fort Worth homeowners own the sewer line from the house to the city main.</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">06</span>
+            <h3 class="toc__title">Whole-home repiping (PEX)</h3>
+            <p class="toc__line">PEX is flexible plastic water pipe that doesn&rsquo;t rust like metal pipe and needs no soldering.</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">07</span>
+            <h3 class="toc__title">Gas line repair and leak detection</h3>
+            <p class="toc__line">By licensed plumbers. In most Fort Worth homes, Atmos Energy does not maintain gas lines on your side of the meter.</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">08</span>
+            <h3 class="toc__title">Fixtures: toilets, faucets, disposals</h3>
+            <p class="toc__line">Toilets, faucets and garbage disposals repaired or replaced.</p>
+          </li>
+          <li class="toc__row">
+            <span class="toc__no" aria-hidden="true">09</span>
+            <h3 class="toc__title">Water softeners and filtration, backflow testing</h3>
+            <!-- PLACEHOLDER: TCEQ backflow tester license (sample) -->
+            <p class="toc__line">A softener swaps hardness minerals for sodium using resin beads recharged with salt. Backflow testing by a TCEQ-licensed tester, license BP00000 (sample).</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 WHILE YOU WAIT -->
+    <section class="section wait" id="wait" aria-labelledby="wait-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__no">No. 03</p>
+          <h2 id="wait-title" class="section__title">While you wait: <em>shut the water off</em></h2>
+          <p class="section__dek">What to do in the minutes before a plumber arrives.</p>
+        </header>
+
+        <aside class="gas" aria-labelledby="gas-title">
+          <svg class="gas__icon" aria-hidden="true" viewBox="0 0 24 24" width="40" height="40"><path d="M12 2 1 21h22L12 2zm0 5.5 7.5 12.5h-15L12 7.5zM11 10v5h2v-5h-2zm0 6v2h2v-2h-2z" fill="currentColor"/></svg>
+          <div>
+            <h3 id="gas-title" class="gas__title">Smell gas? Leave the house first.</h3>
+            <p>Then, from a safe distance, call <strong>911</strong> and your gas utility&rsquo;s 24-hour leak line, <strong>123-555-1234 (sample number)</strong>. Hissing near a gas appliance is also a warning sign; don&rsquo;t rely on smell alone.</p>
+          </div>
+        </aside>
+
+        <div class="wait__grid">
+          <article class="steps">
+            <h3 class="steps__title"><span class="steps__letter">A.</span> The main water shutoff</h3>
+            <ol class="steps__list">
+              <li>In Fort Worth, shut the water off at your <strong>private shutoff valve, on your side of the meter box</strong>. The city&rsquo;s plumbing code has long required one.</li>
+              <li>Find that valve and test it before an emergency, and make sure everyone at home knows where it is.</li>
+              <li>The water meter belongs to the city. Don&rsquo;t handle the meter. You may be charged for damage to it or its antenna.</li>
+              <li>Can&rsquo;t find the valve, or it won&rsquo;t turn? Call the city&rsquo;s 24/7 water emergency line, <strong>123-555-1234 (sample number)</strong>, to have the water turned off, then call us.</li>
+              <li>Don&rsquo;t know where your valve is? Fort Worth urges you to have a plumber locate it. We&rsquo;ll find and tag it on any visit. <span class="sample">Sample</span></li>
+            </ol>
+          </article>
+
+          <figure class="wait__figure reveal">
+            <img src="../assets/img/brass-faucet-handle-dark-800.webp"
+                 srcset="../assets/img/brass-faucet-handle-dark-800.webp 800w, ../assets/img/brass-faucet-handle-dark-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 30vw, 100vw"
+                 width="800" height="534" loading="lazy"
+                 alt="Worn brass cross-handle water tap against a dark background">
+            <figcaption><span class="fig">Fig. 3</span> A worn brass cross-handle tap.</figcaption>
+          </figure>
+
+          <article class="steps">
+            <h3 class="steps__title"><span class="steps__letter">B.</span> The water heater</h3>
+            <ol class="steps__list">
+              <li><strong>Electric heater:</strong> switch off its breaker at the panel. If you can&rsquo;t tell which one, switch off the main breaker. Don&rsquo;t touch wet parts near the heater until the power is off.</li>
+              <li><strong>Gas heater:</strong> turn the gas valve on the pipe feeding the heater so the handle sits across the pipe. Follow the label on your heater for the gas control knob.</li>
+              <li>Then close the cold-water valve on the pipe at the top of the tank, turning clockwise until it stops. No valve? Close the home&rsquo;s main shutoff.</li>
+            </ol>
+            <p class="steps__call">Water still running? <a href="tel:+18175550143">Call (817) 555-0143</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 WATER HEATER GUIDE (editorial explainer on paper) -->
+    <section class="section heater" id="heater" aria-labelledby="heater-title">
+      <div class="wrap heater__grid">
+        <header class="heater__head">
+          <p class="section__no">No. 04 &middot; The explainer</p>
+          <h2 id="heater-title" class="section__title">Repair or replace <em>your water heater?</em></h2>
+          <p class="heater__dek">A short guide to what your tank is telling you, and when a repair still makes sense.</p>
+        </header>
+
+        <figure class="heater__figure reveal">
+          <img src="../assets/img/water-heater-vintage-brass-800.webp"
+               srcset="../assets/img/water-heater-vintage-brass-800.webp 800w, ../assets/img/water-heater-vintage-brass-1600.webp 1600w"
+               sizes="(min-width: 1024px) 30vw, 100vw"
+               width="800" height="1000" loading="lazy"
+               alt="Vintage brass water heater mounted on a green wall">
+          <figcaption><span class="fig">Fig. 4</span> A vintage brass water heater on a painted wall.</figcaption>
+        </figure>
+
+        <div class="heater__body">
+          <dl class="lifespan">
+            <div class="lifespan__item">
+              <dt>Traditional tank</dt>
+              <dd><span class="lifespan__num">8&ndash;12</span> years, typically</dd>
+            </div>
+            <div class="lifespan__item">
+              <dt>Tankless</dt>
+              <dd><span class="lifespan__num">~20</span> years, about</dd>
+            </div>
+          </dl>
+
+          <div class="columns">
+            <h3>Warning signs</h3>
+            <p class="dropcap">Rumbling, banging or popping; any leak around the unit; water that won&rsquo;t stay hot; less hot-water flow; repair costs nearing the cost of a new one.</p>
+
+            <h3>Where it leaks matters</h3>
+            <p>A leak from the base of the tank usually means the tank has corroded through and needs replacing. Leaks at the relief valve, drain valve or top fittings are often repairable.</p>
+
+            <h3>Fort Worth water is hard</h3>
+            <p>Fort Worth tap water measured about 6&ndash;9 grains per gallon of hardness in the city&rsquo;s 2025 data. The city says it is usually hard enough to coat the inside of metal pipes and fixtures. Heated hard water leaves scale in the bottom of the tank.</p>
+
+            <h3>How old is yours?</h3>
+            <p>Your heater&rsquo;s age is coded in its serial number, and every brand codes it differently. Send us a photo of the label and we&rsquo;ll tell you. <span class="sample">Sample</span></p>
+
+            <h3>Permits</h3>
+            <p>Replacing a water heater in Fort Worth requires a city plumbing permit. We pull the permit and schedule the inspection on every replacement. <span class="sample">Sample</span></p>
+          </div>
+
+          <p class="heater__cta">Not sure which side of the line yours is on? <a href="tel:+18175550143">Call (817) 555-0143</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 PLAN AND OFFERS -->
+    <section class="section plan" id="plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__no">No. 05</p>
+          <h2 id="plan-title" class="section__title">The plan, <em>and three offers</em></h2>
+        </header>
+
+        <div class="plan__grid">
+          <article class="membership">
+            <p class="membership__label"><span class="sample">Sample</span> Membership</p>
+            <!-- PLACEHOLDER: plan name and price -->
+            <h3 class="membership__name">Home Plumbing Plan</h3>
+            <p class="membership__price"><span class="membership__amount">$149</span> per year <span class="sample">Sample</span></p>
+            <ul class="membership__list">
+              <li>One annual whole-home plumbing inspection</li>
+              <li>Tank water heater flush, once a year</li>
+              <li><strong>Annual slab leak check:</strong> a meter test for hidden leaks</li>
+              <li>Priority scheduling for members</li>
+              <li>10% off repairs</li>
+              <li>Never an after-hours fee</li>
+            </ul>
+            <a class="btn btn--copper" href="#contact">Ask about the plan</a>
+          </article>
+
+          <figure class="plan__figure reveal">
+            <img src="../assets/img/copper-couplings-row-800.webp"
+                 srcset="../assets/img/copper-couplings-row-800.webp 800w, ../assets/img/copper-couplings-row-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 40vw, 100vw"
+                 width="800" height="534" loading="lazy"
+                 alt="Row of new copper pipe couplings">
+            <figcaption><span class="fig">Fig. 5</span> New copper couplings in a row.</figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER: coupons (sample offers) -->
+          <ul class="coupons" aria-label="Sample offers">
+            <li class="coupon">
+              <p class="coupon__value">$50 off</p>
+              <p class="coupon__desc">any repair of $250 or more</p>
+              <span class="sample">Sample</span>
+            </li>
+            <li class="coupon">
+              <p class="coupon__value">$89</p>
+              <p class="coupon__desc">drain clearing at an accessible cleanout</p>
+              <span class="sample">Sample</span>
+            </li>
+            <li class="coupon">
+              <p class="coupon__value">Free</p>
+              <p class="coupon__desc">second opinion on a water heater replacement quote</p>
+              <span class="sample">Sample</span>
+            </li>
+          </ul>
+        </div>
+
+        <p class="fineprint">Sample offers for this design preview. One coupon per visit.</p>
+
+        <!-- PLACEHOLDER: business terms (pricing, after-hours, warranty, financing, insurance) -->
+        <dl class="terms">
+          <div><dt>Pricing</dt><dd>Upfront flat-rate pricing: you approve the price before work starts. <span class="sample">Sample</span></dd></div>
+          <div><dt>After hours</dt><dd>No after-hours surcharge. <span class="sample">Sample</span></dd></div>
+          <div><dt>Warranty</dt><dd>1-year workmanship warranty on labor (sample terms).</dd></div>
+          <div><dt>Financing</dt><dd>Financing available on approved credit. <span class="sample">Sample</span></dd></div>
+          <div><dt>Insurance</dt><dd>Insured: certificate of insurance on file with the TSBPE. Insurer details on request. (sample)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 06 REVIEWS -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__no">No. 06</p>
+          <h2 id="reviews-title" class="section__title">In their words <em>(sample)</em></h2>
+          <p class="reviews__notice">Sample reviews. Written for this design preview, not by real customers.</p>
+        </header>
+
+        <div class="reviews__grid">
+          <figure class="quote quote--lg">
+            <blockquote><p>Our water heater quit on a Tuesday morning and we had hot water again that afternoon.</p></blockquote>
+            <figcaption>Homeowner (sample)</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>He explained the price before he started, and the bill matched it to the dollar.</p></blockquote>
+            <figcaption>Homeowner (sample)</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>I was sure we had a slab leak. They tested, told me straight what they found, and didn&rsquo;t try to sell me anything I didn&rsquo;t need.</p></blockquote>
+            <figcaption>Homeowner (sample)</figcaption>
+          </figure>
+          <figure class="quote quote--lg">
+            <blockquote><p>It was close to midnight. The person on the phone calmly walked me through shutting the water off before the tech got here.</p></blockquote>
+            <figcaption>Homeowner (sample)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 SERVICE AREA + CLOSING CTA + FORM -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__bg" aria-hidden="true">
+        <img src="../assets/img/copper-pipe-warm-shadow-800.webp"
+             srcset="../assets/img/copper-pipe-warm-shadow-800.webp 800w, ../assets/img/copper-pipe-warm-shadow-1600.webp 1600w, ../assets/img/copper-pipe-warm-shadow-2400.webp 2400w"
+             sizes="100vw" width="800" height="535" loading="lazy" alt="">
+      </div>
+      <div class="wrap contact__grid">
+        <div class="contact__copy">
+          <p class="section__no">No. 07</p>
+          <h2 id="contact-title" class="section__title">Fort Worth <em>and nearby cities</em></h2>
+          <ul class="cities">
+            <li>Fort Worth</li>
+            <li>Benbrook</li>
+            <li>Keller</li>
+            <li>Haltom City</li>
+            <li>North Richland Hills</li>
+            <li>Saginaw</li>
+            <li>Burleson</li>
+          </ul>
+
+          <p class="contact__lead">Water on the floor right now? Don&rsquo;t fill in a form. Call.</p>
+          <!-- PLACEHOLDER: phone number (sample) -->
+          <a class="contact__phone" href="tel:+18175550143">(817)&nbsp;555-0143</a>
+          <p class="contact__meta">Emergency line answered 24/7 &middot; Sample number<br>Licensed RMP M-00000 (sample)</p>
+        </div>
+
+        <form class="form" id="preview-form" action="#" method="post" novalidate aria-labelledby="form-title">
+          <h3 id="form-title" class="form__title">Schedule online</h3>
+          <p class="form__intro">For non-urgent work. We&rsquo;ll call to confirm a time.</p>
+
+          <div class="form__row">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__pair">
+            <div class="form__row">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="form__row">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+            </div>
+          </div>
+          <div class="form__row">
+            <label for="f-address">Address</label>
+            <input id="f-address" name="address" type="text" autocomplete="street-address">
+          </div>
+          <div class="form__pair">
+            <div class="form__row">
+              <label for="f-type">Problem type</label>
+              <select id="f-type" name="problem">
+                <option>Leak or burst pipe</option>
+                <option>Drain or sewer</option>
+                <option>Water heater</option>
+                <option>Slab leak</option>
+                <option>Gas line</option>
+                <option>Fixture</option>
+                <option>Softener or filtration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <label for="f-time">Preferred time</label>
+              <select id="f-time" name="time">
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Any time</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="leak">
+            <legend>Is water actively leaking?</legend>
+            <div class="leak__opts">
+              <label class="leak__opt"><input type="radio" name="leaking" value="yes"> <span>Yes</span></label>
+              <label class="leak__opt"><input type="radio" name="leaking" value="no" checked> <span>No</span></label>
+            </div>
+            <p class="leak__msg" role="status">Shut off your water now and call <a href="tel:+18175550143">(817) 555-0143</a>. <span class="sample">Sample</span></p>
+          </fieldset>
+
+          <div class="form__row">
+            <label for="f-desc">Description</label>
+            <textarea id="f-desc" name="description" rows="4"></textarea>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="f-company">Company (leave blank)</label>
+            <input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <!-- PLACEHOLDER: reCAPTCHA v3 -->
+
+          <button class="btn btn--copper form__submit" type="submit" disabled data-submit>Send request</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <p class="wordmark wordmark--lg">Wrenfield <em>Plumbing</em></p>
+        <p><a href="tel:+18175550143">(817) 555-0143</a> (sample number)</p>
+        <!-- PLACEHOLDER: email (sample) -->
+        <p><a href="mailto:hello@example.com">hello@example.com</a> (sample)</p>
+        <!-- PLACEHOLDER: hours (sample) -->
+        <p>Emergency line answered 24/7. Office Mon&ndash;Sat, 7 am&ndash;6 pm. (sample)</p>
+        <p>Service area only, based in Fort Worth, TX</p>
+      </div>
+
+      <div class="footer__compliance">
+        <!-- PLACEHOLDER: license and registration numbers (sample) -->
+        <p>Wrenfield Plumbing (fictional demo company)<br>
+        Responsible Master Plumber: Jordan Example, License M-00000 (sample)<br>
+        Regulated by the Texas State Board of Plumbing Examiners &middot; tsbpe.texas.gov<br>
+        This is a design sample. Names, license numbers, prices and reviews are placeholders.</p>
+        <p>Board phone: 123-555-1234 (sample number)</p>
+        <p>Photos: royalty-free stock. <a href="../credits.html">Photo credits</a></p>
+      </div>
+
+      <nav class="footer__social" aria-label="Social (placeholders)">
+        <ul>
+          <!-- PLACEHOLDER: social links -->
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Nextdoor</a></li>
+          <li><a href="#">Google Business Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+<!-- SWITCHER -->
+</body>
+</html>
