@@ -50,6 +50,9 @@
   form.querySelectorAll('input[name="leaking"]').forEach(function (radio) {
     radio.addEventListener('change', function () {
       if (leakAlert) leakAlert.classList.toggle('is-visible', leakYes.checked);
+      /* Announce through a live region that is always in the page (WCAG 4.1.3). */
+      var live = document.getElementById('leak-live');
+      if (live) live.textContent = leakYes.checked ? 'Shut off your water now and call (817) 555-0143.' : '';
     });
   });
 

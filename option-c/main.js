@@ -59,7 +59,11 @@
     var status = document.getElementById("form-status");
     form.querySelectorAll('input[name="leaking"]').forEach(function (radio) {
       radio.addEventListener("change", function () {
-        leak.classList.toggle("is-leaking", form.querySelector('input[name="leaking"]:checked').value === "yes");
+        var yes = form.querySelector('input[name="leaking"]:checked').value === "yes";
+        leak.classList.toggle("is-leaking", yes);
+        /* Announce through a live region that is always in the page (WCAG 4.1.3). */
+        var live = document.getElementById("leak-live");
+        if (live) live.textContent = yes ? "Shut off your water now and call (817) 555-0143." : "";
       });
     });
     // Submit stays disabled without JS so a preview form can never send anything.

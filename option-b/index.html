@@ -269,8 +269,8 @@
       </ul>
 
       <!-- PLACEHOLDER: warranty, financing and pricing terms -->
-      <div class="promises" aria-label="How we work (sample terms)">
-        <p class="promises-title">How we work <span class="tag">Sample terms</span></p>
+      <div class="promises">
+        <h3 class="promises-title">How we work <span class="tag">Sample terms</span></h3>
         <ul role="list">
           <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Upfront flat-rate pricing: you approve the price before work starts</li>
           <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No after-hours surcharge</li>
@@ -420,7 +420,7 @@
               <text x="100" y="231" text-anchor="end" class="svg-label strong">Drain valve</text>
               <text x="270" y="285" class="svg-label bad-label">Base of tank</text>
             </svg>
-            <figcaption><span class="key-group"><span class="key key-ok" aria-hidden="true"></span>Often repairable</span> <span class="key-group"><span class="key key-bad" aria-hidden="true"></span>Usually means a new tank</span></figcaption>
+            <figcaption><span class="key-group"><span class="key key-ok" aria-hidden="true"></span>Top fittings, relief valve, drain valve: often repairable</span> <span class="key-group"><span class="key key-bad" aria-hidden="true"></span>Base of tank: usually means a new tank</span></figcaption>
           </figure>
           <div class="sticky-note">
             <h3>How old is yours?</h3>
@@ -561,11 +561,11 @@
         <form class="request-form" action="#" method="post" novalidate>
           <div class="field-row">
             <div class="field">
-              <label for="f-name">Name</label>
+              <label for="f-name">Name (required)</label>
               <input id="f-name" name="name" type="text" autocomplete="name" required>
             </div>
             <div class="field">
-              <label for="f-phone">Phone</label>
+              <label for="f-phone">Phone (required)</label>
               <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
             </div>
           </div>
@@ -613,7 +613,8 @@
               <label for="leak-yes">Yes</label>
             </div>
           </fieldset>
-          <p class="leak-alert" role="status">
+          <p class="sr-only" id="leak-live" aria-live="assertive"></p>
+          <p class="leak-alert">
             <svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg>
             <span>Shut off your water now and call <a href="tel:+18175550143">(817) 555-0143</a>. <span class="tag tag-light">Sample</span></span>
           </p>

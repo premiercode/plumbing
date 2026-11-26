@@ -47,6 +47,14 @@
     var alertLine = document.getElementById("leak-alert");
     if (submit) submit.disabled = false;
 
+    /* Announce the leak alert through a live region that is always in the page (WCAG 4.1.3). */
+    var live = document.getElementById("leak-live");
+    form.querySelectorAll('input[name="leaking"]').forEach(function (r) {
+      r.addEventListener("change", function () {
+        if (live) live.textContent = form.querySelector("#leak-yes").checked ? "Shut off your water now and call (817) 555-0143." : "";
+      });
+    });
+
     /* Fallback for browsers without :has() */
     var supportsHas = window.CSS && CSS.supports && CSS.supports("selector(:has(*))");
     if (!supportsHas && alertLine) {

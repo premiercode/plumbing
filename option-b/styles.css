@@ -127,7 +127,7 @@ strong { font-weight: 700; }
 }
 .header-inner {
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   justify-content: space-between;
   align-items: center;
   gap: var(--s-2) var(--s-4);
@@ -838,7 +838,7 @@ strong { font-weight: 700; }
   font-size: 1.0625rem;
   color: var(--ink);
   background: #fff;
-  border: 1.5px solid #8f9a98;
+  border: 1.5px solid #7a8583;
   border-radius: 10px;
   padding: 0.6rem 0.8rem;
   transition: border-color 150ms ease, box-shadow 150ms ease;
@@ -846,13 +846,13 @@ strong { font-weight: 700; }
 .field textarea { resize: vertical; min-height: 110px; }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--teal-700); }
 .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible {
-  outline: none;
+  outline: 3px solid var(--teal-600);
+  outline-offset: 2px;
   border-color: var(--teal-700);
-  box-shadow: 0 0 0 4px var(--teal-200);
 }
 .leak-toggle { border: 0; padding: 0; margin: 0; }
 .leak-toggle legend { padding: 0; margin-bottom: 0.4rem; }
-.segmented { display: inline-flex; background: var(--cream); border: 1.5px solid #8f9a98; border-radius: 999px; padding: 4px; gap: 4px; }
+.segmented { display: inline-flex; background: var(--cream); border: 1.5px solid #7a8583; border-radius: 999px; padding: 4px; gap: 4px; }
 .segmented input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .segmented label {
   min-width: 84px; min-height: 44px;
@@ -941,7 +941,7 @@ strong { font-weight: 700; }
 }
 .float-call .icon { width: 26px; height: 26px; fill: currentColor; stroke: none; }
 .float-call:hover { background: var(--teal-900); color: #fff; }
-.float-call:focus-visible { outline-color: var(--marigold); }
+.float-call:focus-visible { outline: 3px solid var(--teal-900); outline-offset: 2px; box-shadow: 0 0 0 2px #fff; }
 .js .float-call.is-hidden { opacity: 0; transform: translateY(16px) scale(0.9); pointer-events: none; visibility: hidden; }
 @media (min-width: 960px) { .float-call { display: none; } }
 
@@ -968,7 +968,7 @@ strong { font-weight: 700; }
 .motion .draw.is-drawn .screen { opacity: 1; }
 .motion .pipe-run.is-drawn .wheel-g { animation: turn 1.2s cubic-bezier(.3, .7, .2, 1) 1.1s both; transform-box: fill-box; transform-origin: 50% 50%; }
 .motion .pipe-run .drip { opacity: 0; }
-.motion .pipe-run.is-drawn .drip { animation: drip 2.4s ease-in 1.6s 3 both; }
+.motion .pipe-run.is-drawn .drip { animation: drip 2.4s ease-in 1.6s 2 both; } /* WCAG 2.2.2: ends within 5s of start */
 
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes turn { from { transform: rotate(-90deg); } to { transform: rotate(0); } }
@@ -1066,7 +1066,8 @@ body > a.float-call.float-call { padding: 0; }
 
 /* B9: hint that the mobile nav scrolls */
 @media (max-width: 959px) {
-  .site-nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+  .site-nav { -webkit-mask-image: linear-gradient(to left, transparent, #000 2.5rem); mask-image: linear-gradient(to left, transparent, #000 2.5rem); scroll-padding-inline: 2.5rem; }
+  .site-nav ul::after { content: ""; flex: 0 0 2.5rem; }
 }
 
 /* B10: sticky header on desktop */
@@ -1074,3 +1075,18 @@ body > a.float-call.float-call { padding: 0; }
   html { scroll-padding-top: 6rem; }
   .site-header { position: sticky; top: 0; z-index: 40; background: rgb(251 245 233 / 0.96); backdrop-filter: blur(6px); }
 }
+
+/* ---------- Accessibility fixes (WCAG 2.2 AA audit) ---------- */
+/* 2.4.7: keep focus rings inside the horizontally scrolling nav */
+.site-nav a:focus-visible { outline-offset: -3px; }
+/* 1.4.11: marigold ring is under 3:1 on the paper plan card */
+.plan .plan-card :focus-visible { outline-color: var(--teal-600); }
+/* 1.4.10: wordmark can wrap at 320px */
+.wordmark { flex-wrap: wrap; row-gap: 0; }
+/* 1.4.3: coupon drawing would cover the coupon text at mid widths */
+@media (max-width: 1099px) { .coupon-art { display: none; } }
+/* 4.1.3: live region for the leak warning */
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* 1.4.10: longer legend labels must wrap at 320px */
+.key-group { white-space: normal; align-items: flex-start; }
+.key { flex: none; margin-top: 0.25em; }

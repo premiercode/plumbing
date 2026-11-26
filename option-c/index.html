@@ -61,7 +61,7 @@
 
           <!-- PLACEHOLDER: phone number (sample) -->
           <a class="hero__phone" href="tel:+18175550143" aria-label="Call (817) 555-0143">
-            <span class="hero__phone-num">(817)&nbsp;555-0143</span>
+            <span class="hero__phone-num">(817) 555-0143</span>
           </a>
           <p class="hero__phone-note">Sample number. Tap to call from your phone.</p>
 
@@ -122,7 +122,7 @@
           </article>
         </div>
 
-        <ol class="toc" start="3">
+        <ol class="toc" start="3" role="list">
           <li class="toc__row">
             <span class="toc__no" aria-hidden="true">III.</span>
             <h3 class="toc__title">Emergency leak and burst-pipe repair</h3>
@@ -183,7 +183,7 @@
         <div class="wait__grid">
           <article class="steps">
             <h3 class="steps__title">The main water shutoff</h3>
-            <ol class="steps__list">
+            <ol class="steps__list" role="list">
               <li>In Fort Worth, shut the water off at your <strong>private shutoff valve, on your side of the meter box</strong>. The city&rsquo;s plumbing code has long required one.</li>
               <li>Find that valve and test it before an emergency, and make sure everyone at home knows where it is.</li>
               <li>The water meter belongs to the city. Don&rsquo;t handle the meter. You may be charged for damage to it or its antenna.</li>
@@ -203,7 +203,7 @@
 
           <article class="steps">
             <h3 class="steps__title">The water heater</h3>
-            <ol class="steps__list">
+            <ol class="steps__list" role="list">
               <li><strong>Electric heater:</strong> switch off its breaker at the panel. If you can&rsquo;t tell which one, switch off the main breaker. Don&rsquo;t touch wet parts near the heater until the power is off.</li>
               <li><strong>Gas heater:</strong> turn the gas valve on the pipe feeding the heater so the handle sits across the pipe. Follow the label on your heater for the gas control knob.</li>
               <li>Then close the cold-water valve on the pipe at the top of the tank, turning clockwise until it stops. No valve? Close the home&rsquo;s main shutoff.</li>
@@ -282,7 +282,7 @@
             <!-- PLACEHOLDER: plan name and price -->
             <h3 class="membership__name">Home Plumbing Plan</h3>
             <p class="membership__price"><span class="membership__amount">$149</span> per year <span class="sample">Sample</span></p>
-            <ul class="membership__list">
+            <ul class="membership__list" role="list">
               <li>One annual whole-home plumbing inspection</li>
               <li>Tank water heater flush, once a year</li>
               <li><strong>Annual slab leak check:</strong> a meter test for hidden leaks</li>
@@ -295,7 +295,7 @@
 
           <div class="plan__offers">
           <!-- PLACEHOLDER: coupons (sample offers) -->
-          <ul class="coupons" aria-label="Sample offers">
+          <ul class="coupons" aria-label="Sample offers" role="list">
             <li class="coupon">
               <p class="coupon__value">$50 off</p>
               <p class="coupon__desc">any repair of $250 or more</p>
@@ -368,7 +368,7 @@
         <div class="contact__copy">
           <p class="section__no">No. 07</p>
           <h2 id="contact-title" class="section__title">Fort Worth <em>and nearby cities</em></h2>
-          <ul class="cities">
+          <ul class="cities" role="list">
             <li>Fort Worth</li>
             <li>Benbrook</li>
             <li>Keller</li>
@@ -380,7 +380,7 @@
 
           <p class="contact__lead">Water on the floor right now? Don&rsquo;t fill in a form. Call.</p>
           <!-- PLACEHOLDER: phone number (sample) -->
-          <a class="contact__phone" href="tel:+18175550143">(817)&nbsp;555-0143</a>
+          <a class="contact__phone" href="tel:+18175550143">(817) 555-0143</a>
           <p class="contact__meta">Emergency line answered 24/7 &middot; Sample number<br>Licensed RMP M-00000 (sample)</p>
         </div>
 
@@ -389,12 +389,12 @@
           <p class="form__intro">For non-urgent work. We&rsquo;ll call to confirm a time.</p>
 
           <div class="form__row">
-            <label for="f-name">Name</label>
+            <label for="f-name">Name (required)</label>
             <input id="f-name" name="name" type="text" autocomplete="name" required>
           </div>
           <div class="form__pair">
             <div class="form__row">
-              <label for="f-phone">Phone</label>
+              <label for="f-phone">Phone (required)</label>
               <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
             </div>
             <div class="form__row">
@@ -437,7 +437,8 @@
               <label class="leak__opt"><input type="radio" name="leaking" value="yes"> <span>Yes</span></label>
               <label class="leak__opt"><input type="radio" name="leaking" value="no" checked> <span>No</span></label>
             </div>
-            <p class="leak__msg" role="status">Shut off your water now and call <a href="tel:+18175550143">(817) 555-0143</a>. <span class="sample">Sample</span></p>
+            <p class="sr-only" id="leak-live" aria-live="assertive"></p>
+            <p class="leak__msg">Shut off your water now and call <a href="tel:+18175550143">(817) 555-0143</a>. <span class="sample">Sample</span></p>
           </fieldset>
 
           <div class="form__row">
