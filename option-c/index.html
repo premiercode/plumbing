@@ -3,7 +3,7 @@
   Concept: an editorial, magazine-style homepage in dark slate, copper and brass, where the
   phone number is set like a cover line and the trade is shown in close-up pipe-work photography.
   Look first at: the hero (the phone number set as the headline, with the license beside it),
-  then the services "contents" page and the water heater explainer.
+  then the services index and the water heater explainer.
 -->
 <!doctype html>
 <html lang="en">
@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400..700&display=swap">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="main.js" defer></script>
@@ -30,7 +31,7 @@
 
   <header class="masthead">
     <div class="wrap masthead__inner">
-      <a class="wordmark" href="#top">Wrenfield <em>Plumbing</em></a>
+      <a class="wordmark" href="#top"><span class="kern-w">W</span>renfield <em>Plumbing</em></a>
       <nav class="nav" aria-label="Sections">
         <ul>
           <li><a href="#services">Services</a></li>
@@ -50,11 +51,11 @@
   </header>
 
   <main id="main">
-    <!-- 01 HERO -->
+    <!-- HERO -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero__grid">
         <div class="hero__copy">
-          <p class="kicker"><span class="kicker__no">No. 01</span> <span>Fort Worth, TX<span class="kicker__more"> &middot; Residential plumbing</span></span></p>
+          <p class="kicker"><span>Fort Worth, TX<span class="kicker__more"> &middot; Residential plumbing</span></span></p>
           <h1 id="hero-title" class="hero__title">Plumbing done properly, <em>at any hour.</em></h1>
 
           <p class="badge"><span class="badge__dot" aria-hidden="true"></span> Emergency line answered 24/7</p>
@@ -86,18 +87,16 @@
       </div>
     </section>
 
-    <!-- 02 SERVICES -->
+    <!-- SERVICES -->
     <section class="section services" id="services" aria-labelledby="services-title">
       <div class="wrap">
         <header class="section__head">
-          <p class="section__no">No. 02</p>
-          <h2 id="services-title" class="section__title">Contents: <em>what we fix</em></h2>
+          <h2 id="services-title" class="section__title"><span class="kern-w">W</span>hat we fix</h2>
           <p class="section__dek">Nine kinds of work, listed plainly. The two that North Texas homes call about most come first.</p>
         </header>
 
         <div class="services__feature">
           <article class="feature feature--slab">
-            <p class="feature__no">I.</p>
             <h3 class="feature__title">Slab leak detection and repair</h3>
             <p class="feature__lede">A slab leak is a leak in a water line under your home&rsquo;s concrete foundation.</p>
             <p>Signs to watch for: warm or damp spots on the floor, running water you can hear when nothing is on, an unusually high water bill, low water pressure, new cracks.</p>
@@ -114,61 +113,52 @@
           </figure>
 
           <article class="feature feature--heater">
-            <p class="feature__no">II.</p>
-            <h3 class="feature__title">Water heaters: tank and tankless repair and replacement</h3>
+            <h3 class="feature__title"><span class="kern-w">W</span>ater heaters: tank and tankless repair and replacement</h3>
             <p class="feature__lede">Repair when it makes sense, replacement when it doesn&rsquo;t.</p>
             <p>We pull the City of Fort Worth permit and schedule the inspection on every water heater replacement. <span class="sample">Sample</span></p>
             <p><a class="textlink" href="#heater">Read the repair-or-replace guide</a></p>
           </article>
         </div>
 
-        <ol class="toc" start="3" role="list">
+        <ul class="toc" role="list">
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">III.</span>
             <h3 class="toc__title">Emergency leak and burst-pipe repair</h3>
             <p class="toc__line">Active leaks and burst pipes, answered 24/7, with no after-hours surcharge (sample).</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">IV.</span>
             <h3 class="toc__title">Drain cleaning and hydro-jetting</h3>
             <p class="toc__line">Hydro-jetting uses high-pressure water to scour grease and debris from drain lines.</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">V.</span>
             <h3 class="toc__title">Sewer camera inspection and line repair</h3>
             <p class="toc__line">A camera shows where a clog, root or break is before anyone digs. Fort Worth homeowners own the sewer line from the house to the city main.</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">VI.</span>
-            <h3 class="toc__title">Whole-home repiping (PEX)</h3>
+            <h3 class="toc__title"><span class="kern-w">W</span>hole-home repiping (PEX)</h3>
             <p class="toc__line">PEX is flexible plastic water pipe that doesn&rsquo;t rust like metal pipe and needs no soldering.</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">VII.</span>
             <h3 class="toc__title">Gas line repair and leak detection</h3>
             <p class="toc__line">By licensed plumbers. In most Fort Worth homes, Atmos Energy does not maintain gas lines on your side of the meter.</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">VIII.</span>
             <h3 class="toc__title">Fixtures: toilets, faucets, disposals</h3>
             <p class="toc__line">Toilets, faucets and garbage disposals repaired or replaced.</p>
           </li>
           <li class="toc__row">
-            <span class="toc__no" aria-hidden="true">IX.</span>
-            <h3 class="toc__title">Water softeners and filtration, backflow testing</h3>
+            <h3 class="toc__title"><span class="kern-w">W</span>ater softeners and filtration, backflow testing</h3>
             <!-- PLACEHOLDER: TCEQ backflow tester license (sample) -->
             <p class="toc__line">A softener swaps hardness minerals for sodium using resin beads recharged with salt. Backflow testing by a TCEQ-licensed tester, license BP00000 (sample).</p>
           </li>
-        </ol>
+        </ul>
       </div>
     </section>
 
-    <!-- 03 WHILE YOU WAIT -->
+    <!-- WHILE YOU WAIT -->
     <section class="section wait" id="wait" aria-labelledby="wait-title">
       <div class="wrap">
         <header class="section__head">
-          <p class="section__no">No. 03</p>
-          <h2 id="wait-title" class="section__title">While you wait: <em>shut the water off</em></h2>
+          <h2 id="wait-title" class="section__title"><span class="kern-w">W</span>hile you wait: shut the water off</h2>
           <p class="section__dek">What to do in the minutes before a plumber arrives.</p>
         </header>
 
@@ -183,13 +173,13 @@
         <div class="wait__grid">
           <article class="steps">
             <h3 class="steps__title">The main water shutoff</h3>
+            <p class="steps__lede">Find your shutoff valve and test it before an emergency, and make sure everyone at home knows where it is.</p>
             <ol class="steps__list" role="list">
               <li>In Fort Worth, shut the water off at your <strong>private shutoff valve, on your side of the meter box</strong>. The city&rsquo;s plumbing code has long required one.</li>
-              <li>Find that valve and test it before an emergency, and make sure everyone at home knows where it is.</li>
-              <li>The water meter belongs to the city. Don&rsquo;t handle the meter. You may be charged for damage to it or its antenna.</li>
               <li>Can&rsquo;t find the valve, or it won&rsquo;t turn? Call the city&rsquo;s 24/7 water emergency line, <strong><span class="nw">123-555-1234</span> (sample number)</strong>, to have the water turned off, then call us.</li>
-              <li>Don&rsquo;t know where your valve is? Fort Worth urges you to have a plumber locate it. We&rsquo;ll find and tag it on any visit. <span class="sample">Sample</span></li>
             </ol>
+            <p class="steps__after">The water meter belongs to the city. Don&rsquo;t handle the meter. You may be charged for damage to it or its antenna.</p>
+            <p class="steps__after">Don&rsquo;t know where your valve is? Fort Worth urges you to have a plumber locate it. We&rsquo;ll find and tag it on any visit. <span class="sample">Sample</span></p>
           </article>
 
           <figure class="wait__figure reveal">
@@ -204,9 +194,18 @@
           <article class="steps">
             <h3 class="steps__title">The water heater</h3>
             <ol class="steps__list" role="list">
-              <li><strong>Electric heater:</strong> switch off its breaker at the panel. If you can&rsquo;t tell which one, switch off the main breaker. Don&rsquo;t touch wet parts near the heater until the power is off.</li>
-              <li><strong>Gas heater:</strong> turn the gas valve on the pipe feeding the heater so the handle sits across the pipe. Follow the label on your heater for the gas control knob.</li>
-              <li>Then close the cold-water valve on the pipe at the top of the tank, turning clockwise until it stops. No valve? Close the home&rsquo;s main shutoff.</li>
+              <li>
+                <p class="steps__do">Cut the power or the gas.</p>
+                <div class="fork">
+                  <p class="fork__opt"><strong>Electric heater:</strong> switch off its breaker at the panel. If you can&rsquo;t tell which one, switch off the main breaker. Don&rsquo;t touch wet parts near the heater until the power is off.</p>
+                  <p class="fork__or">or</p>
+                  <p class="fork__opt"><strong>Gas heater:</strong> turn the gas valve on the pipe feeding the heater so the handle sits across the pipe. Follow the label on your heater for the gas control knob.</p>
+                </div>
+              </li>
+              <li>
+                <p class="steps__do">Close the cold-water valve.</p>
+                <p>It&rsquo;s on the pipe at the top of the tank. Turn it clockwise until it stops. No valve? Close the home&rsquo;s main shutoff.</p>
+              </li>
             </ol>
             <p class="steps__call">Water still running? <a href="tel:+18175550143">Call (817) 555-0143</a></p>
           </article>
@@ -214,13 +213,12 @@
       </div>
     </section>
 
-    <!-- 04 WATER HEATER GUIDE (editorial explainer on paper) -->
+    <!-- WATER HEATER GUIDE (editorial explainer on paper) -->
     <section class="section heater" id="heater" aria-labelledby="heater-title">
       <div class="wrap heater__grid">
         <div class="heater__lead">
         <header class="heater__head">
-          <p class="section__no">No. 04 &middot; The explainer</p>
-          <h2 id="heater-title" class="section__title">Repair or replace <em>your water heater?</em></h2>
+          <h2 id="heater-title" class="section__title">Repair or replace your water heater?</h2>
           <p class="heater__dek">A short guide to what your tank is telling you, and when a repair still makes sense.</p>
         </header>
 
@@ -247,13 +245,19 @@
           </dl>
 
           <div class="columns">
-            <div class="col-group"><h3>Warning signs</h3>
-            <p class="dropcap">Rumbling, banging or popping; any leak around the unit; water that won&rsquo;t stay hot; less hot-water flow; repair costs nearing the cost of a new one.</p></div>
+            <div class="col-group"><h3><span class="kern-w">W</span>here it leaks matters</h3>
+            <p class="dropcap">A leak from the base of the tank usually means the tank has corroded through and needs replacing. Leaks at the relief valve, drain valve or top fittings are often repairable.</p></div>
 
-            <div class="col-group"><h3>Where it leaks matters</h3>
-            <p>A leak from the base of the tank usually means the tank has corroded through and needs replacing. Leaks at the relief valve, drain valve or top fittings are often repairable.</p></div>
+            <div class="col-group"><h3><span class="kern-w">W</span>arning signs</h3>
+            <ul class="signs" role="list">
+              <li>Rumbling, banging or popping</li>
+              <li>Any leak around the unit</li>
+              <li>Water that won&rsquo;t stay hot</li>
+              <li>Less hot-water flow</li>
+              <li>Repair costs nearing the cost of a new one</li>
+            </ul></div>
 
-            <div class="col-group"><h3>Fort Worth water is hard</h3>
+            <div class="col-group"><h3>Fort <span class="kern-w">W</span>orth water is hard</h3>
             <p>Fort Worth tap water measured about 6&ndash;9 grains per gallon of hardness in the city&rsquo;s 2025 data. The city says it is usually hard enough to coat the inside of metal pipes and fixtures. Heated hard water leaves scale in the bottom of the tank.</p></div>
 
             <div class="col-group"><h3>How old is yours?</h3>
@@ -268,17 +272,16 @@
       </div>
     </section>
 
-    <!-- 05 PLAN AND OFFERS -->
+    <!-- PLAN AND OFFERS -->
     <section class="section plan" id="plan" aria-labelledby="plan-title">
       <div class="wrap">
         <header class="section__head">
-          <p class="section__no">No. 05</p>
-          <h2 id="plan-title" class="section__title">The plan, <em>and three offers</em></h2>
+          <h2 id="plan-title" class="section__title">The plan, and three offers</h2>
         </header>
 
         <div class="plan__grid">
           <article class="membership">
-            <p class="membership__label"><span class="sample">Sample</span> Membership</p>
+            <p class="membership__label">Membership <span class="sample">Sample</span></p>
             <!-- PLACEHOLDER: plan name and price -->
             <h3 class="membership__name">Home Plumbing Plan</h3>
             <p class="membership__price"><span class="membership__amount">$149</span> per year <span class="sample">Sample</span></p>
@@ -313,26 +316,25 @@
             </li>
           </ul>
           <p class="fineprint">Sample offers for this design preview. One coupon per visit.</p>
+
+          <!-- PLACEHOLDER: business terms (pricing, after-hours, warranty, financing, insurance) -->
+          <dl class="terms">
+            <div><dt>Pricing</dt><dd>Upfront flat-rate pricing: you approve the price before work starts. <span class="sample">Sample</span></dd></div>
+            <div><dt>After hours</dt><dd>No after-hours surcharge. <span class="sample">Sample</span></dd></div>
+            <div><dt>Warranty</dt><dd>1-year workmanship warranty on labor (sample terms).</dd></div>
+            <div><dt>Financing</dt><dd>Financing available on approved credit. <span class="sample">Sample</span></dd></div>
+            <div><dt>Insurance</dt><dd>Insured: certificate of insurance on file with the TSBPE. Insurer details on request. (sample)</dd></div>
+          </dl>
           </div>
         </div>
-
-        <!-- PLACEHOLDER: business terms (pricing, after-hours, warranty, financing, insurance) -->
-        <dl class="terms">
-          <div><dt>Pricing</dt><dd>Upfront flat-rate pricing: you approve the price before work starts. <span class="sample">Sample</span></dd></div>
-          <div><dt>After hours</dt><dd>No after-hours surcharge. <span class="sample">Sample</span></dd></div>
-          <div><dt>Warranty</dt><dd>1-year workmanship warranty on labor (sample terms).</dd></div>
-          <div><dt>Financing</dt><dd>Financing available on approved credit. <span class="sample">Sample</span></dd></div>
-          <div><dt>Insurance</dt><dd>Insured: certificate of insurance on file with the TSBPE. Insurer details on request. (sample)</dd></div>
-        </dl>
       </div>
     </section>
 
-    <!-- 06 REVIEWS -->
+    <!-- REVIEWS -->
     <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
       <div class="wrap">
         <header class="section__head">
-          <p class="section__no">No. 06</p>
-          <h2 id="reviews-title" class="section__title">In their words <em>(sample)</em></h2>
+          <h2 id="reviews-title" class="section__title">In their words <span class="section__title-note">(sample)</span></h2>
           <p class="reviews__notice">Sample reviews. Written for this design preview, not by real customers.</p>
         </header>
 
@@ -357,7 +359,7 @@
       </div>
     </section>
 
-    <!-- 07 SERVICE AREA + CLOSING CTA + FORM -->
+    <!-- SERVICE AREA + CLOSING CTA + FORM -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="contact__bg" aria-hidden="true">
         <img src="../assets/img/copper-pipe-warm-shadow-800.webp"
@@ -366,10 +368,9 @@
       </div>
       <div class="wrap contact__grid">
         <div class="contact__copy">
-          <p class="section__no">No. 07</p>
-          <h2 id="contact-title" class="section__title">Fort Worth <em>and nearby cities</em></h2>
+          <h2 id="contact-title" class="section__title">Fort <span class="kern-w">W</span>orth and nearby cities</h2>
           <ul class="cities" role="list">
-            <li>Fort Worth</li>
+            <li>Fort <span class="kern-w">W</span>orth</li>
             <li>Benbrook</li>
             <li>Keller</li>
             <li>Haltom City</li>
@@ -462,7 +463,7 @@
   <footer class="footer">
     <div class="wrap footer__grid">
       <div class="footer__brand">
-        <p class="wordmark wordmark--lg">Wrenfield <em>Plumbing</em></p>
+        <p class="wordmark wordmark--lg"><span class="kern-w">W</span>renfield <em>Plumbing</em></p>
         <p><a href="tel:+18175550143">(817) 555-0143</a> (sample number)</p>
         <!-- PLACEHOLDER: email (sample) -->
         <p><a href="mailto:hello@example.com">hello@example.com</a> (sample)</p>

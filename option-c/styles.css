@@ -215,14 +215,8 @@ figcaption {
     align-items: center;
   }
   .nav a:hover { color: var(--copper-text); }
-  .nav__no {
-    font-family: var(--serif);
-    font-style: italic;
-    color: var(--copper-text);
-    font-size: 0.875rem;
-  }
   .masthead__call-label { display: inline; font-weight: 600; opacity: 0.85; }
-  .masthead__call-label::after { content: " \00b7"; }
+  .masthead__call-label::after { content: " \00b7"; content: " \00b7" / ""; }
   .masthead__call { padding-inline: 1.1rem; }
 }
 
@@ -232,14 +226,35 @@ figcaption {
   border-top: 1px solid var(--rule);
 }
 
+/* Section heads: a printer's double rule (copper over hairline) carries the structure instead of numbers. */
 .section__head {
+  --rule-a: var(--copper);
+  --rule-b: var(--rule-strong);
   display: grid;
   gap: 0.75rem;
   margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
-  max-width: 52rem;
+  padding-top: clamp(1.25rem, 2.4vw, 2rem);
+  background:
+    linear-gradient(var(--rule-a), var(--rule-a)) 0 0 / 100% 2px no-repeat,
+    linear-gradient(var(--rule-b), var(--rule-b)) 0 6px / 100% 1px no-repeat;
+}
+.section__head > .section__dek,
+.section__head > .reviews__notice { max-width: 40rem; }
+
+@media (min-width: 1024px) {
+  .section__head {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    column-gap: clamp(2rem, 5vw, 6rem);
+    align-items: last baseline;
+  }
+  .section__head > .section__title { grid-column: 1; }
+  .section__head > :not(.section__title) { grid-column: 2; }
+  /* the shutoff head runs the other way: dek hangs left, title right */
+  .wait .section__head { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+  .wait .section__head > .section__title { grid-column: 2; grid-row: 1; }
+  .wait .section__head > .section__dek { grid-column: 1; grid-row: 1; }
 }
 
-.section__no,
 .kicker {
   font-size: 0.8125rem;
   font-weight: 700;
@@ -251,12 +266,6 @@ figcaption {
   align-items: center;
   gap: 0.9rem;
 }
-.section__no::after {
-  content: "";
-  flex: 0 0 4rem;
-  height: 1px;
-  background: var(--rule-strong);
-}
 
 .section__title {
   font-family: var(--serif);
@@ -265,7 +274,12 @@ figcaption {
   letter-spacing: -0.01em;
   font-weight: 500;
 }
-.section__title em { color: var(--copper-text); font-weight: 400; }
+.section__title-note { font-family: var(--sans); font-size: 0.32em; font-weight: 600; letter-spacing: 0; color: var(--brass); vertical-align: 0.9em; }
+
+/* This Bodoni Moda build has no kerning pairs after capital W ("W ater"); font-kerning and opsz 96 did not
+   close it, so the W is pulled in by hand in display headings and the wordmark. */
+.section__title, .feature__title, .toc__title, .steps__title, .columns h3, .wordmark { font-kerning: normal; }
+.kern-w { margin-right: -0.07em; }
 
 .section__dek {
   font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
@@ -319,16 +333,6 @@ figcaption {
 }
 
 .kicker { gap: 0.6rem; flex-wrap: wrap; letter-spacing: 0.12em; font-size: 0.75rem; }
-.kicker__no {
-  font-family: var(--serif);
-  font-style: italic;
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: 1rem;
-  font-weight: 500;
-  padding-right: 0.6rem;
-  border-right: 1px solid var(--rule-strong);
-}
 
 .hero__title {
   font-family: var(--serif);
@@ -454,13 +458,6 @@ figcaption {
   border-top: 2px solid var(--copper);
   padding-top: 1.5rem;
 }
-.feature__no {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.5rem;
-  color: var(--copper-text);
-  margin: 0 0 0.25rem;
-}
 .feature__title {
   font-family: var(--serif);
   font-size: clamp(1.75rem, 2.6vw, 2.5rem);
@@ -472,7 +469,7 @@ figcaption {
   color: var(--paper);
   font-weight: 600;
 }
-.feature p:not(.feature__lede):not(.feature__no) { color: var(--muted); }
+.feature p:not(.feature__lede) { color: var(--muted); }
 .feature__aside {
   border-left: 1px solid var(--rule-strong);
   padding-left: 1rem;
@@ -511,18 +508,9 @@ figcaption {
 .toc { list-style: none; border-top: 1px solid var(--rule-strong); margin-top: clamp(3.5rem, 7vw, 6rem); }
 .toc__row {
   display: grid;
-  grid-template-columns: 3.6rem 1fr;
-  column-gap: 0.5rem;
+  grid-template-columns: 1fr;
   padding: 1.35rem 0;
   border-bottom: 1px solid var(--rule);
-}
-.toc__no {
-  grid-row: span 2;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.5rem;
-  line-height: 1.1;
-  color: var(--copper-text);
 }
 .toc__title {
   font-family: var(--serif);
@@ -547,13 +535,12 @@ figcaption {
   .feature--heater { margin-top: 8rem; }
 
   .toc__row {
-    grid-template-columns: 5rem minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
     column-gap: 2rem;
     align-items: baseline;
     padding: 1.6rem 0;
     transition: background-color 0.3s ease;
   }
-  .toc__no { grid-row: auto; font-size: 1.6rem; }
   .toc__title { margin: 0; }
 }
 
@@ -594,7 +581,29 @@ figcaption {
   margin-bottom: 0.5rem;
   border-bottom: 1px solid var(--rule-strong);
 }
-.steps__letter { font-style: italic; color: var(--copper-text); margin-right: 0.25rem; }
+
+.steps__lede {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1875rem;
+  line-height: 1.4;
+  color: var(--muted);
+  margin: 0.75rem 0 0.5rem;
+}
+.steps__after { margin: 1.25rem 0 0; color: var(--paper); }
+.steps__list li > p { margin: 0; }
+.steps__list li > p + p { margin-top: 0.35rem; }
+.steps__do { font-weight: 700; color: #fff; }
+.fork { margin-top: 0.6rem; border-left: 1px solid var(--rule-strong); padding-left: 1rem; }
+.fork__opt { margin: 0; }
+.fork__or {
+  margin: 0.35rem 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  color: var(--copper-text);
+}
 
 .steps__list { list-style: none; counter-reset: step; }
 .steps__list li {
@@ -641,16 +650,22 @@ figcaption {
   border-top: 0;
 }
 .heater a { color: var(--ink-copper); }
-.heater .section__no { color: var(--ink-copper); }
-.heater .section__no::after { background: rgba(127, 66, 25, 0.5); }
-.heater .section__title em { color: var(--ink-copper); }
+.heater .section__head,
+.heater__head { --rule-a: var(--ink-text); --rule-b: rgba(29, 34, 38, 0.45); }
 .heater .sample { color: var(--ink-copper); }
 .heater figcaption { color: var(--ink-muted); border-top-color: rgba(127, 66, 25, 0.3); }
 .heater .fig { color: var(--ink-copper); }
 
 .heater__grid { display: grid; gap: 2.5rem; }
 .heater__lead { display: grid; gap: 2.5rem; }
-.heater__head { display: grid; gap: 0.75rem; }
+.heater__head {
+  display: grid;
+  gap: 0.75rem;
+  padding-top: clamp(1.25rem, 2.4vw, 2rem);
+  background:
+    linear-gradient(var(--rule-a), var(--rule-a)) 0 0 / 100% 2px no-repeat,
+    linear-gradient(var(--rule-b), var(--rule-b)) 0 6px / 100% 1px no-repeat;
+}
 .heater__dek {
   font-family: var(--serif);
   font-style: italic;
@@ -700,6 +715,22 @@ figcaption {
 }
 .columns p { color: var(--ink-text); margin-bottom: 1.5rem; }
 .col-group { break-inside: avoid; page-break-inside: avoid; }
+.signs { list-style: none; margin: 0 0 1.5rem; border-top: 1px solid rgba(29, 34, 38, 0.2); }
+.signs li {
+  position: relative;
+  padding: 0.45rem 0 0.45rem 1.4rem;
+  border-bottom: 1px solid rgba(29, 34, 38, 0.2);
+  color: var(--ink-text);
+}
+.signs li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  width: 0.75rem;
+  height: 1px;
+  background: var(--ink-copper);
+}
 .dropcap::first-letter {
   float: left;
   font-family: var(--serif);
@@ -731,7 +762,7 @@ figcaption {
   }
   .heater__lead { grid-column: 1 / span 5; grid-row: 1 / span 2; display: grid; gap: 2rem; align-content: start; }
   .heater .section__title { font-size: clamp(2.5rem, 3.6vw, 3.75rem); }
-  .heater__figure img { aspect-ratio: 5 / 4; object-position: 50% 35%; }
+  .heater__figure img { aspect-ratio: 4 / 5; object-position: 50% 35%; }
   .heater__body { grid-column: 7 / span 6; grid-row: 1 / span 2; }
 }
 
@@ -841,8 +872,10 @@ figcaption {
 
   .coupon { display: grid; grid-template-columns: 9rem 1fr; align-items: center; gap: 1rem; padding-right: 6rem; }
   .coupon__value { margin: 0; }
-  .terms { grid-template-columns: repeat(5, 1fr); column-gap: 2rem; }
-  .terms div { border-bottom: 0; padding-right: 0.5rem; }
+  /* terms sit under the coupons as a ledger: term left, detail right */
+  .terms { grid-template-columns: 1fr; margin-top: 2.5rem; }
+  .terms div { display: grid; grid-template-columns: 8.5rem 1fr; column-gap: 1.25rem; align-items: baseline; padding: 0.85rem 0; }
+  .terms dd { margin: 0; }
 }
 
 /* ---------- Reviews ---------- */
@@ -878,12 +911,11 @@ figcaption {
   margin: 0;
   font-family: var(--sans);
   font-style: normal;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.9375rem;
+  font-weight: 600;
   color: var(--copper-text);
 }
+.quote figcaption::before { content: ""; display: inline-block; width: 1.5rem; height: 1px; background: var(--copper-text); vertical-align: 0.3em; margin-right: 0.6rem; }
 
 @media (min-width: 900px) {
   .reviews__grid {
@@ -919,7 +951,13 @@ figcaption {
 
 .contact__grid { display: grid; gap: 3rem; }
 
-.contact .section__title { margin: 0.75rem 0 1.5rem; }
+.contact .section__title { margin: 0 0 1.5rem; }
+.contact__copy {
+  padding-top: clamp(1.25rem, 2.4vw, 2rem);
+  background:
+    linear-gradient(var(--copper), var(--copper)) 0 0 / 100% 2px no-repeat,
+    linear-gradient(var(--rule-strong), var(--rule-strong)) 0 6px / 100% 1px no-repeat;
+}
 
 .cities {
   list-style: none;
@@ -932,7 +970,7 @@ figcaption {
   color: var(--paper);
 }
 .cities li:not(:last-child)::after {
-  content: "/";
+  content: "/"; content: "/" / "";
   color: var(--copper-text);
   margin: 0 0.6rem;
   font-style: italic;
@@ -968,10 +1006,8 @@ figcaption {
 .form__pair { display: grid; gap: 0 1rem; }
 .form label,
 .leak legend {
-  font-size: 0.8125rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.9375rem;
+  font-weight: 600;
   color: var(--copper-text);
 }
 .form input[type="text"],
@@ -1013,8 +1049,6 @@ figcaption {
   padding: 0 1.1rem;
   border: 1px solid #857a6e;
   cursor: pointer;
-  text-transform: none !important;
-  letter-spacing: 0 !important;
   font-size: 1rem !important;
   color: var(--paper) !important;
   font-weight: 600 !important;
@@ -1055,7 +1089,7 @@ figcaption {
     gap: clamp(2rem, 3vw, 3.5rem);
     align-items: start;
   }
-  .contact__copy { grid-column: 1 / span 6; padding-top: 1rem; }
+  .contact__copy { grid-column: 1 / span 6; }
   .form { grid-column: 8 / span 5; }
 }
 
@@ -1070,7 +1104,7 @@ figcaption {
 }
 .footer p { margin-bottom: 0.6rem; }
 .footer__grid { display: grid; gap: 2.5rem; }
-.wordmark--lg { font-size: 2rem; margin-bottom: 1.25rem !important; }
+.wordmark--lg { white-space: normal; font-size: 2rem; margin-bottom: 1.25rem !important; }
 .footer__compliance p:first-child { line-height: 1.7; }
 .footer__social ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .footer__social a { display: inline-flex; min-height: 44px; align-items: center; }
